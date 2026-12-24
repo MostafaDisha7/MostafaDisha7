@@ -1,0 +1,100 @@
+{
+  "title": "آلة أنتيكيثيرا: الصندوق اللي سبق الساعات الأوروبية بألف وخمسميت سنة",
+  "topic": "تحقيق-أنتيكيثيرا",
+  "size": "1920x1080",
+  "fps": 30,
+  "shots": [
+    {
+      "image": "assets/antikythera/01-divers-1900.jpg",
+      "duration": 4.0,
+      "motion": "zoom-in",
+      "focalPoint": { "x": 50, "y": 42 }
+    },
+    {
+      "image": "assets/antikythera/03-fragment-a-nama.jpg",
+      "duration": 4.0,
+      "motion": "pan-right",
+      "focalPoint": { "x": 50, "y": 50 }
+    }
+  ],
+  "captions": [
+    {
+      "text": "من حطام سفينة رومانية على عمق خمسة وأربعين متر",
+      "start": 0.0,
+      "end": 4.0,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "بدأت أطول عملية تفكيك أثرية في القرن العشرين.",
+      "start": 4.0,
+      "end": 8.0,
+      "mode": "word-by-word"
+    }
+  ],
+  "redStringBoard": {
+    "duration": 5.0,
+    "heading": "خيط الأدلة: من قاع البحر للأشعة المقطعية",
+    "nodes": [
+      {
+        "id": "ephebe",
+        "image": "assets/antikythera/02-ephebe-bronze.jpg",
+        "label": "كنز الحطام — 1900",
+        "x": 22,
+        "y": 48,
+        "width": 320
+      },
+      {
+        "id": "gears",
+        "image": "assets/antikythera/04-gear-mapping.jpg",
+        "label": "خريطة التروس — 1974",
+        "x": 50,
+        "y": 60,
+        "width": 320
+      },
+      {
+        "id": "model",
+        "image": "assets/antikythera/09-full-mechanism-hall.jpg",
+        "label": "النموذج الكامل — 2006",
+        "x": 78,
+        "y": 44,
+        "width": 320
+      }
+    ],
+    "connections": [
+      { "from": "ephebe", "to": "gears" },
+      { "from": "gears", "to": "model" }
+    ]
+  },
+  "showSourceCard": {
+    "duration": 4.0,
+    "heading": "المصادر والأرشيف"
+  },
+  "endCard": {
+    "duration": 4.0,
+    "label": "انتظروا الحلقة القادمة",
+    "nextEpisodeNumber": 2,
+    "nextEpisodeTitle": "مخطوطة فوينيتش: الكتاب اللي كسر كل خبراء فك الشفرات",
+    "teaser": "ميتين وأربعين صفحة مرسومة بنباتات ملهاش وجود ومكتوبة بأبجدية مجهولة من القرن الخمستاشر."
+  },
+  "audio": null,
+  "sources": [
+    {
+      "title": "Decoding the Ancient Greek Astronomical Calculator",
+      "archive": "Nature Vol. 444",
+      "year": "2006",
+      "reference": "Tony Freeth et al."
+    },
+    {
+      "title": "Gears from the Greeks: The Antikythera Mechanism",
+      "archive": "American Philosophical Society",
+      "year": "1974",
+      "reference": "Derek J. de Solla Price"
+    },
+    {
+      "title": "Antikythera Collection — Bronze Fragment A",
+      "archive": "National Archaeological Museum, Athens",
+      "year": "1902",
+      "reference": "Inv. No. X 15087"
+    }
+  ]
+}

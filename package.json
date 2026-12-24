@@ -1,0 +1,33 @@
+{
+  "name": "remotion-arabic-doc-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "مكتبة مكونات Remotion للفيديوهات الوثائقية والريلز مع فحص ذاتي إلزامي قبل التسليم",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "tsx scripts/render-video.ts",
+    "render:cover": "tsx scripts/render-cover.ts",
+    "verify": "tsx scripts/verify-video.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/cairo": "^5.1.0",
+    "@fontsource/noto-sans-arabic": "^5.1.0",
+    "@remotion/bundler": "4.0.286",
+    "@remotion/cli": "4.0.286",
+    "@remotion/renderer": "4.0.286",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.286",
+    "sharp": "^0.33.5",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

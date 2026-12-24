@@ -1,0 +1,199 @@
+{
+  "title": "آلة أنتيكيثيرا: أول كمبيوتر ميكانيكي في التاريخ",
+  "topic": "آلة-أنتيكيثيرا",
+  "size": "1080x1920",
+  "fps": 30,
+  "shots": [
+    {
+      "image": "assets/antikythera/01-divers-1900.jpg",
+      "duration": 4.0,
+      "motion": "zoom-in",
+      "focalPoint": { "x": 52, "y": 46 }
+    },
+    {
+      "image": "assets/antikythera/02-ephebe-bronze.jpg",
+      "duration": 4.0,
+      "motion": "zoom-out",
+      "focalPoint": { "x": 50, "y": 22 }
+    },
+    {
+      "image": "assets/antikythera/03-fragment-a-nama.jpg",
+      "duration": 4.0,
+      "motion": "zoom-in",
+      "focalPoint": { "x": 50, "y": 50 }
+    },
+    {
+      "image": "assets/antikythera/04-gear-mapping.jpg",
+      "duration": 3.6,
+      "motion": "pan-up",
+      "focalPoint": { "x": 46, "y": 55 }
+    },
+    {
+      "image": "assets/antikythera/05-transparent-gears.jpg",
+      "duration": 3.8,
+      "motion": "zoom-in",
+      "focalPoint": { "x": 50, "y": 48 }
+    },
+    {
+      "image": "assets/antikythera/06-side-crank-gears.jpg",
+      "duration": 3.6,
+      "motion": "pan-left",
+      "focalPoint": { "x": 48, "y": 50 }
+    },
+    {
+      "image": "assets/antikythera/07-spiral-dials.jpg",
+      "duration": 3.8,
+      "motion": "zoom-out",
+      "focalPoint": { "x": 50, "y": 46 }
+    },
+    {
+      "image": "assets/antikythera/08-greek-inscriptions.jpg",
+      "duration": 3.6,
+      "motion": "pan-right",
+      "focalPoint": { "x": 54, "y": 52 }
+    },
+    {
+      "image": "assets/antikythera/09-full-mechanism-hall.jpg",
+      "duration": 3.6,
+      "motion": "zoom-in",
+      "focalPoint": { "x": 54, "y": 44 }
+    }
+  ],
+  "captions": [
+    {
+      "text": "ربيع سنة 1900 قدام جزيرة يونانية",
+      "start": 0.0,
+      "end": 2.0,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "غواصين إسفنج لقوا سفينة غرقانة",
+      "start": 2.0,
+      "end": 4.0,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "طلعوا منها تماثيل برونز ورخام",
+      "start": 4.0,
+      "end": 6.0,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "ونقلوا الكنز كله لمتحف أثينا.",
+      "start": 6.0,
+      "end": 8.0,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "وبعد شهور، وسط المخزن",
+      "start": 8.0,
+      "end": 10.0,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "كتلة برونز مصدّية اتشرخت نصين.",
+      "start": 10.0,
+      "end": 12.0,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "جواها ظهر حاجة مستحيلة في وقتها",
+      "start": 12.0,
+      "end": 13.8,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "أسنان تروس متعشّقة بدقة ملليمترات.",
+      "start": 13.8,
+      "end": 15.6,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "لما صوروها بالأشعة المقطعية",
+      "start": 15.6,
+      "end": 17.5,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "عدّوا أكتر من تلاتين ترس برونز",
+      "start": 17.5,
+      "end": 19.4,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "بتشتغل بيد واحدة من الجنب",
+      "start": 19.4,
+      "end": 21.2,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "وعمرها أكتر من ألفين سنة.",
+      "start": 21.2,
+      "end": 23.0,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "بتحسب حركة الشمس والقمر",
+      "start": 23.0,
+      "end": 24.9,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "ومواعيد الكسوف باليوم والساعة.",
+      "start": 24.9,
+      "end": 26.8,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "ومحفور على ضهرها باليوناني القديم",
+      "start": 26.8,
+      "end": 28.6,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "كتالوج تشغيل الجهاز بالكامل.",
+      "start": 28.6,
+      "end": 30.4,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "أول كمبيوتر ميكانيكي في التاريخ",
+      "start": 30.4,
+      "end": 32.2,
+      "mode": "word-by-word"
+    },
+    {
+      "text": "اسمه آلة أنتيكيثيرا.",
+      "start": 32.2,
+      "end": 34.0,
+      "mode": "full-line"
+    }
+  ],
+  "audio": null,
+  "sources": [
+    {
+      "title": "Decoding the Ancient Greek Astronomical Calculator Known as the Antikythera Mechanism",
+      "archive": "Nature Vol. 444, pp. 587–591",
+      "year": "2006",
+      "reference": "Tony Freeth et al."
+    },
+    {
+      "title": "Gears from the Greeks: The Antikythera Mechanism — A Calendar Computer from ca. 80 B.C.",
+      "archive": "Transactions of the American Philosophical Society",
+      "year": "1974",
+      "reference": "Derek J. de Solla Price"
+    },
+    {
+      "title": "The Antikythera Shipwreck Collection — Fragment A",
+      "archive": "National Archaeological Museum, Athens",
+      "year": "1902",
+      "reference": "Inv. No. X 15087"
+    }
+  ],
+  "cover": {
+    "image": "assets/antikythera/03-fragment-a-nama.jpg",
+    "twoWords": "كمبيوتر الإغريق",
+    "focalPoint": { "x": 50, "y": 48 },
+    "accentSecondWord": true
+  }
+}
