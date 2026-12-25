@@ -23,10 +23,10 @@
       "focalPoint": { "x": 50, "y": 50 }
     },
     {
-      "image": "assets/antikythera/04-gear-mapping.jpg",
+      "image": "assets/antikythera/04-fragment-a-gears-nama.jpg",
       "duration": 3.6,
       "motion": "pan-up",
-      "focalPoint": { "x": 46, "y": 55 }
+      "focalPoint": { "x": 50, "y": 48 }
     },
     {
       "image": "assets/antikythera/05-transparent-gears.jpg",
@@ -35,28 +35,28 @@
       "focalPoint": { "x": 50, "y": 48 }
     },
     {
-      "image": "assets/antikythera/06-side-crank-gears.jpg",
+      "image": "assets/antikythera/06-fragment-a-side-nama.jpg",
       "duration": 3.6,
       "motion": "pan-left",
-      "focalPoint": { "x": 48, "y": 50 }
+      "focalPoint": { "x": 50, "y": 48 }
     },
     {
-      "image": "assets/antikythera/07-spiral-dials.jpg",
+      "image": "assets/antikythera/07-spiral-dials-nama.jpg",
       "duration": 3.8,
       "motion": "zoom-out",
-      "focalPoint": { "x": 50, "y": 46 }
+      "focalPoint": { "x": 50, "y": 48 }
     },
     {
-      "image": "assets/antikythera/08-greek-inscriptions.jpg",
+      "image": "assets/antikythera/08-fragment-c-nama.jpg",
       "duration": 3.6,
       "motion": "pan-right",
-      "focalPoint": { "x": 54, "y": 52 }
+      "focalPoint": { "x": 50, "y": 48 }
     },
     {
-      "image": "assets/antikythera/09-full-mechanism-hall.jpg",
+      "image": "assets/antikythera/09-fragment-b-nama.jpg",
       "duration": 3.6,
       "motion": "zoom-in",
-      "focalPoint": { "x": 54, "y": 44 }
+      "focalPoint": { "x": 50, "y": 48 }
     }
   ],
   "captions": [
@@ -188,6 +188,18 @@
       "archive": "National Archaeological Museum, Athens",
       "year": "1902",
       "reference": "Inv. No. X 15087"
+    },
+    {
+      "title": "Frammenti del meccanismo di Antikythera (Fragments A, B, C — Corroded Bronze Originals, 150–100 BC)",
+      "archive": "National Archaeological Museum, Athens / Wikimedia Commons (CC BY-SA 3.0)",
+      "year": "2020",
+      "reference": "Inv. No. X 15087 — Photos by Francesco Bini (Sailko), files 07–10"
+    },
+    {
+      "title": "NAMA Machine d'Anticythère — Bronze Dial Reconstruction Exhibit",
+      "archive": "National Archaeological Museum, Athens / Wikimedia Commons (CC BY-SA 2.5)",
+      "year": "2007",
+      "reference": "Photo by Marsyas (NAMA Machine d'Anticythère 5)"
     }
   ],
   "cover": {
