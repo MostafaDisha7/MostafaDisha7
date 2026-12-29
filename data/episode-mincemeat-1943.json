@@ -1,0 +1,3588 @@
+{
+ "meta": {
+  "title": "عملية اللحم المفروم ١٩٤٣: الجثة اللي خدعت هتلر",
+  "channel": "حبر وسر",
+  "episode": "عملية اللحم المفروم ١٩٤٣",
+  "edition": "long-form-archive",
+  "publish_at": "2027-01-06T18:00:00+02:00",
+  "aspect": "16:9",
+  "specs": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "duration_seconds": 1103.93,
+   "total_frames": 33118,
+   "scene_count": 97,
+   "caption_bottom_ratio": 0.84,
+   "caption_width_px": 1560,
+   "title_top_px": 96,
+   "margins": "نسبية — كل الهوامش نِسَب من العرض/الطول، مش بكسلات منسوخة من نسخة 9:16"
+  },
+  "palette": {
+   "background": "#0B0B0D",
+   "accent": "#D63A2C",
+   "text_primary": "#FFFFFF",
+   "text_secondary": "#B8B8B8",
+   "card_background": "#141416",
+   "card_border": "#2A2A2E"
+  },
+  "audio": {
+   "vo_file": "public/vo.wav",
+   "voice": "Charon",
+   "sample_rate": 24000,
+   "channels": 1,
+   "integrated_lufs": -16,
+   "true_peak_dbtp": -1,
+   "timing_source": "مدد مبنية على توقيت الصوت المسجَّل (18:23.92) — مش تقديرات"
+  },
+  "rules": {
+   "images": "صورة واحدة لكل لقطة، مفيش صورة تتكرر أكتر من مرتين، ومفيش نفس المصدر في خلال ٣٠ ثانية، ومفيش نفس التأطير مرتين",
+   "framing": "الصورة تملأ الكادر (cover). البورتريهات في بانل على خلفية داكنة — الوش كامل، مفيش قص ولا زوم زيادة",
+   "captions": "سطر مختصر بمعنى الكلام، ممنوع معلومة مش في التعليق أو بتناقضه",
+   "no_red_oval": "ممنوع الشكل البيضاوي الأحمر المقطوع اللي كان في نسخة الريل",
+   "scrim": "تدرّج أسود ٥٠–٧٠٪ تحت أي عنوان على خلفية فاتحة أو مزدحمة",
+   "sfx": "مؤثرات حقيقية على الحدث، ممنوع ambience خلفية، ممنوع ترند سونج"
+  },
+  "flow_clips": {
+   "note": "٤ كليبات 6 ثواني 16:9 — مصطفى بيجيبها. مكانها محدد في اللقطات kind=flow. الكليب full-screen، مفيش inset.",
+   "required": [
+    "flow/01_submarine_surfacing.mp4 — الغواصة طالعة على السطح",
+    "flow/02_body_drifting.mp4 — الجثة طافية",
+    "flow/03_body_found_beach.mp4 — الجثة على الشاطئ",
+    "flow/04_troops_landing_sicily.mp4 — نزول الجنود على صقلية"
+   ],
+   "handling": "الكليب full-screen. لو اللقطة أطول من ٦ ثواني، الكليب يشتغل كامل وبعدين يثبّت على آخر فريم (hold_last_frame). مفيش inset ومفيش إطار حوالين الكليب."
+  }
+ },
+ "parts": [
+  {
+   "n": "١",
+   "name": "الفتحة",
+   "para_from": 1,
+   "para_to": 5
+  },
+  {
+   "n": "٢",
+   "name": "ليه كانوا محتاجين الخدعة",
+   "para_from": 6,
+   "para_to": 13
+  },
+  {
+   "n": "٣",
+   "name": "مين الراجل اللي في الكيس",
+   "para_from": 14,
+   "para_to": 25
+  },
+  {
+   "n": "٤",
+   "name": "ويليام مارتن",
+   "para_from": 26,
+   "para_to": 31
+  },
+  {
+   "n": "٥",
+   "name": "الجواب",
+   "para_from": 32,
+   "para_to": 43
+  },
+  {
+   "n": "٦",
+   "name": "الرحلة وإسبانيا",
+   "para_from": 44,
+   "para_to": 51
+  },
+  {
+   "n": "٧",
+   "name": "اللي الألمان عملوه",
+   "para_from": 52,
+   "para_to": 74
+  },
+  {
+   "n": "٨",
+   "name": "اللي مش معروف",
+   "para_from": 75,
+   "para_to": 84
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "part": "١ — الفتحة",
+   "start_sec": 0,
+   "end_sec": 13.34,
+   "start_frame": 0,
+   "end_frame": 400,
+   "badge": "٣٠ أبريل ١٩٤٣",
+   "spokenText": "في نص ليلة 30 أبريل 1943، غواصة بريطانية طلعت على سطح الماية قريب من ساحل إسبانيا. على الضهر كان فيه كيس معدن، وجوّاه جثة راجل لابس بدلة عسكرية.",
+   "caption": {
+    "before": "غواصة بريطانية طلعت على السطح، وعلى ضهرها كيس معدن.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "كيس معدن على ",
+    "keyword": "سطح الغواصة",
+    "after": ""
+   },
+   "kind": "flow",
+   "clip": "flow/01_submarine_surfacing.mp4",
+   "clip_hint": "غواصة بريطانية من الحرب العالمية التانية طالعة على سطح البحر ليلًا، على ضهرها أسطوانة معدن كبيرة، موج هادي، إضاءة قمر، 16:9، 6 ثواني، واقعي أرشيفي",
+   "clip_seconds": 6,
+   "hold_last_frame": true,
+   "image": null,
+   "credit": "Flow — مشهد مولّد، مش أرشيفي",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 2,
+   "part": "١ — الفتحة",
+   "start_sec": 13.34,
+   "end_sec": 21.92,
+   "start_frame": 400,
+   "end_frame": 658,
+   "badge": "مزمور ٣٩",
+   "spokenText": "الظابط قرأ مزمور 39، والجثة اتنزلت في الماية. المحرّكات لفّت لورا عشان الدفع يودّيها للساحل، والغواصة غرقت ورجعت.",
+   "caption": {
+    "before": "قرأ مزمور ٣٩، والجثة اتنزلت ",
+    "keyword": "في الماية",
+    "after": "."
+   },
+   "title": {
+    "before": "الجثة ",
+    "keyword": "في الماية",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_05.jpg",
+   "credit": "غواصة سيراف — Wikimedia Commons (CC BY-SA 2.0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:HMS_Seraph_(9902944345).jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 3,
+   "part": "١ — الفتحة",
+   "start_sec": 21.92,
+   "end_sec": 33.83,
+   "start_frame": 658,
+   "end_frame": 1015,
+   "badge": "جواب كدب",
+   "spokenText": "الجثة دي بقت واحدة من أهم أوراق الخداع في الحرب العالمية التانية. مش لأن الراجل كان حد مهم — بالعكس، هو كان راجل ما حدش يعرفه.",
+   "caption": {
+    "before": "الجثة بقت من أهم أوراق الخداع، واللي في شنطتها جواب كدب.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "جواب ",
+    "keyword": "مزيّف",
+    "after": " في شنطة"
+   },
+   "kind": "archive",
+   "image": "images/MC_09.jpg",
+   "credit": "كارنيه ويليام مارتن — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Major_Martin.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 4,
+   "part": "١ — الفتحة",
+   "start_sec": 33.83,
+   "end_sec": 41.93,
+   "start_frame": 1015,
+   "end_frame": 1258,
+   "badge": "",
+   "spokenText": "لكن اللي كان في شنطته كان جواب كدب، مكتوب بإيد جنرالات حقيقيين، وبيتكلم عن إنزال مش هيحصل.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "جواب ",
+    "keyword": "مزيّف",
+    "after": " في شنطة"
+   },
+   "kind": "archive",
+   "image": "images/MC_08.jpg",
+   "credit": "اللفتنانت جنرال أرشيبالد ناي — IWM ART LD 3205 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Lieutenant-general_a_E_Nye,_Cb,_Mc_Art.IWMARTLD3205.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 5,
+   "part": "١ — الفتحة",
+   "start_sec": 41.94,
+   "end_sec": 54.33,
+   "start_frame": 1258,
+   "end_frame": 1630,
+   "badge": "كازابلانكا، يناير ١٩٤٣",
+   "spokenText": "إزاي جثة راجل واحد قدرت تخلي هتلر يستنى الإنزال في المكان الغلط؟ في يناير 1943، في مؤتمر كازابلانكا، الحلفاء قعدوا يقرروا يحتلوا إيه بعد شمال أفريقيا.",
+   "caption": {
+    "before": "إزاي جثة راجل واحد تخلي هتلر يستنى في المكان الغلط؟",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "السؤال: ",
+    "keyword": "إزاي",
+    "after": "؟"
+   },
+   "kind": "archive",
+   "image": "images/MC_20.jpg",
+   "credit": "مؤتمر كازابلانكا — US Navy / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:80-G-38559_(25601980716).jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 6,
+   "part": "٢ — ليه كانوا محتاجين الخدعة",
+   "start_sec": 54.33,
+   "end_sec": 73.87,
+   "start_frame": 1630,
+   "end_frame": 2216,
+   "badge": "عملية هاسكي",
+   "spokenText": "الاختيار وقع على صقلية، والكود كان «عملية هاسكي». وكانت المشكلة واضحة: صقلية هي أوضح حاجة في البحر المتوسط. أكبر جزيرة في البحر المتوسط، وقاعدة طيارات وطرق بحرية. فيه مقولة منسوبة لتشرشل بيقول فيها إن أي حد غير أهبل هيعرف إنها صقلية.",
+   "caption": {
+    "before": "الاختيار وقع على صقلية، أكبر جزيرة في ",
+    "keyword": "البحر المتوسط",
+    "after": "."
+   },
+   "title": {
+    "before": "أكبر جزيرة في ",
+    "keyword": "البحر المتوسط",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_34.jpg",
+   "credit": "خريطة صقلية — Wikimedia Commons (CC BY-SA 4.0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Sicily_Map.png",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 7,
+   "part": "٢ — ليه كانوا محتاجين الخدعة",
+   "start_sec": 73.86,
+   "end_sec": 89.11,
+   "start_frame": 2216,
+   "end_frame": 2673,
+   "badge": "عملية باركلي",
+   "spokenText": "يعني الألمان مستنيينها. وده أسوأ حاجة ممكنة في إنزال بحري. فالحلفاء عملوا حاجة أكبر من خدعة واحدة: برنامج خداع اسمه «عملية باركلي». الفكرة إنهم يخلّوا الألمان يبصّوا ناحية تانية خالص: اليونان والبلقان.",
+   "caption": {
+    "before": "الألمان مستنيين صقلية، فالحلفاء عملوا برنامج ",
+    "keyword": "خداع",
+    "after": " اسمه باركلي."
+   },
+   "title": {
+    "before": "برنامج ",
+    "keyword": "خداع",
+    "after": " كامل"
+   },
+   "kind": "archive",
+   "image": "images/MC_17.jpg",
+   "credit": "مظليون قبل صقلية — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:US_paratroops_bound_for_Sicily.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 8,
+   "part": "٢ — ليه كانوا محتاجين الخدعة",
+   "start_sec": 89.11,
+   "end_sec": 98.16,
+   "start_frame": 2673,
+   "end_frame": 2945,
+   "badge": "الجيش التاني عشر",
+   "spokenText": "وعملوا حاجة عبيطة في شكلها ومحترفة في تفاصيلها: جيش وهمي. سموه الجيش التاني عشر، وحطوا مقره الوهمي في القاهرة.",
+   "caption": {
+    "before": "عملوا جيش ",
+    "keyword": "وهمي",
+    "after": " اسمه الجيش التاني عشر، ومقره في القاهرة."
+   },
+   "title": {
+    "before": "جيش ",
+    "keyword": "وهمي",
+    "after": " في القاهرة"
+   },
+   "kind": "archive",
+   "image": "images/MC_31.jpg",
+   "credit": "دبابة شيرمان في صقلية — IWM TR 1244 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Local_children_crowd_aboard_a_Sherman_Mk_III_tank_of_the_County_of_London_Yeomanry_in_the_village_of_Belpasso_near_Catania_in_Sicily,_August_1943._TR1244.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 9,
+   "part": "٢ — ليه كانوا محتاجين الخدعة",
+   "start_sec": 98.17,
+   "end_sec": 112.94,
+   "start_frame": 2945,
+   "end_frame": 3388,
+   "badge": "١٢ فرقة",
+   "spokenText": "الجيش ده كان المفروض فيه 12 فرقة. مفيش ولا واحد منهم موجود. لكن كان فيه مكاتب، وكان فيه إشارات لاسلكية بتطلع منه، وكان فيه مناورات في سوريا بعربيات ودبابات منفوخة بالهوا.",
+   "caption": {
+    "before": "١٢ فرقة على الورق، ومفيش ",
+    "keyword": "ولا فرقة",
+    "after": " منهم موجودة."
+   },
+   "title": {
+    "before": "مفيش ",
+    "keyword": "ولا فرقة",
+    "after": " منهم"
+   },
+   "kind": "archive",
+   "image": "images/MC_32.jpg",
+   "credit": "مشاة في صقلية — IWM NA 5413 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Men_of_the_6th_Battalion,_The_Royal_Inniskilling_Fusiliers,_78th_Division,_await_orders_to_move_into_Centuripe,_Sicily,_2_August_1943._NA5413.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 10,
+   "part": "٢ — ليه كانوا محتاجين الخدعة",
+   "start_sec": 112.94,
+   "end_sec": 126.76,
+   "start_frame": 3388,
+   "end_frame": 3803,
+   "badge": "",
+   "spokenText": "جابوا مترجمين يوناني وخرايط يونانية وعملة يونانية. وفي نفس الوقت، في تونس، حيث المقر الحقيقي للإنزال، قلّلوا الكلام على اللاسلكي لأقصى درجة واشتغلوا على التليفونات الأرضية. ليه البلقان بالتحديد؟",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "مفيش ",
+    "keyword": "ولا فرقة",
+    "after": " منهم"
+   },
+   "kind": "archive",
+   "image": "images/MC_40.jpg",
+   "credit": "الجيش البريطاني في صقلية — IWM NA 5666 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_British_Army_in_Sicily_1943_NA5666.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 11,
+   "part": "٢ — ليه كانوا محتاجين الخدعة",
+   "start_sec": 126.76,
+   "end_sec": 142.67,
+   "start_frame": 3803,
+   "end_frame": 4280,
+   "badge": "البلقان",
+   "spokenText": "لأن هتلر كان خايف عليها خوف حقيقي. البلقان كانت مصدر نحاس وبوكسايت وكروم وبترول لصناعة الحرب الألمانية. والحلفاء كانوا عارفين الخوف ده. بس برنامج خداع كامل زي ده بياخد شهور، والإنزال كان مقرر في يوليو.",
+   "caption": {
+    "before": "هتلر كان ",
+    "keyword": "خايف",
+    "after": " على البلقان خوف حقيقي."
+   },
+   "title": {
+    "before": "هتلر كان ",
+    "keyword": "خايف",
+    "after": " عليها"
+   },
+   "kind": "archive",
+   "image": "images/MC_13.jpg",
+   "credit": "أدميرال في المخابرات البحرية — IWM A 20777 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_Royal_Navy_during_the_Second_World_War_A20777.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 12,
+   "part": "٢ — ليه كانوا محتاجين الخدعة",
+   "start_sec": 142.67,
+   "end_sec": 148.13,
+   "start_frame": 4280,
+   "end_frame": 4444,
+   "badge": "",
+   "spokenText": "فمحتاجين حاجة صغيرة، سريعة، وبتضرب في نفس النقطة. والحاجة دي كانت جثة.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "هتلر كان ",
+    "keyword": "خايف",
+    "after": " عليها"
+   },
+   "kind": "archive",
+   "image": "images/MC_41.jpg",
+   "credit": "حملة صقلية ١٩٤٣ — IWM CNA 1075 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_Campaign_in_Sicily_1943_CNA1075_(cropped).jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 13,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 148.13,
+   "end_sec": 160.41,
+   "start_frame": 4444,
+   "end_frame": 4812,
+   "badge": "أبيربارجويد، جنوب ويلز",
+   "spokenText": "اسمه جليندور مايكل. اتولد في 29 مارس 1907 في بلدة صغيرة في جنوب ويلز اسمها أبيربارجويد. أبوه كان عامل في منجم فحم، ومات وهو عنده 15 سنة.",
+   "caption": {
+    "before": "اسمه ",
+    "keyword": "جليندور مايكل",
+    "after": "، اتولد سنة ١٩٠٧ في جنوب ويلز."
+   },
+   "title": {
+    "before": "اسمه ",
+    "keyword": "جليندور مايكل",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_04.jpg",
+   "credit": "جثة جليندور مايكل — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Glyndwr_Michael.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 14,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 160.4,
+   "end_sec": 167.22,
+   "start_frame": 4812,
+   "end_frame": 5017,
+   "badge": "",
+   "spokenText": "أمه ماتت وهو عنده 31. يعني وهو في التلاتينات من عمره، ما بقاش له حد.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "اسمه ",
+    "keyword": "جليندور مايكل",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_42.jpg",
+   "credit": "مراكب إنزال على شاطئ جيلا — US Coast Guard / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:26-G-1788_Sicily_Invasion,_July_1943.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 15,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 167.22,
+   "end_sec": 177.68,
+   "start_frame": 5017,
+   "end_frame": 5330,
+   "badge": "لندن، الشارع",
+   "spokenText": "ساب البلدة، واشتغل شغل متقطع: جنينة، عتالة. وبعدها الدنيا سقطت منه خالص، فطلع لندن وعاش في الشارع. ملوش بيت، ملوش شغل، ملوش صحاب.",
+   "caption": {
+    "before": "ساب البلدة، واشتغل شغل متقطع، وبعدها عاش في الشارع.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "مفيش ",
+    "keyword": "بيت",
+    "after": " ولا شغل"
+   },
+   "kind": "archive",
+   "image": "images/MC_49.jpg",
+   "credit": "لندن ١٩٤٣ — IWM D 16393 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Wartime_Theatre-_Entertainment_in_London,_England,_UK,_August_1943_D16393.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 16,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 177.68,
+   "end_sec": 193.59,
+   "start_frame": 5330,
+   "end_frame": 5808,
+   "badge": "يناير ١٩٤٣",
+   "spokenText": "في يناير 1943 لقوه في مخزن مهجور قريب من محطة كينجز كروس، تعبان جدًا. كان أكل سم فئران. السم ده في الحرب كان معجون بيتحط على قشر عيش عشان يجذب الفيران، والراجل الجعان أكل القشر.",
+   "caption": {
+    "before": "لقوه في مخزن مهجور قريب من كينجز كروس، أكل سم ",
+    "keyword": "فئران",
+    "after": "."
+   },
+   "title": {
+    "before": "سم ",
+    "keyword": "فئران",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_47.jpg",
+   "credit": "مكتب حكومي بريطاني ١٩٤٣ — IWM D 12912 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_work_of_the_Ministry_of_Information_during_the_Second_World_War,_1943_D12912.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 17,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 193.59,
+   "end_sec": 199.95,
+   "start_frame": 5808,
+   "end_frame": 5999,
+   "badge": "سانت بانكراس",
+   "spokenText": "اتنقل مستشفى سانت بانكراس، ومات بعدها بيومين، في 28 يناير 1943، عنده 36 سنة.",
+   "caption": {
+    "before": "اتنقل مستشفى سانت بانكراس، ومات بعدها بيومين.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "مات ",
+    "keyword": "لوحده",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_04.jpg",
+   "credit": "جثة جليندور مايكل — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Glyndwr_Michael.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 18,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 199.96,
+   "end_sec": 212.69,
+   "start_frame": 5999,
+   "end_frame": 6381,
+   "badge": "محل جدل",
+   "spokenText": "هل كان انتحار؟ ولا كان جوع؟ المصادر مش متأكدة، وده لسه محل جدل. اللي حصل بعد كده هو إن جثة الراجل ده بقت أهم حاجة في المخابرات البريطانية.",
+   "caption": {
+    "before": "انتحار ولا ",
+    "keyword": "جوع؟",
+    "after": " المصادر مش متأكدة."
+   },
+   "title": {
+    "before": "انتحار ولا ",
+    "keyword": "جوع؟",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_01.jpg",
+   "credit": "سير برنارد سبيلسبري — Wellcome Collection / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:BernardSpilsbury.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 19,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 212.69,
+   "end_sec": 230.88,
+   "start_frame": 6381,
+   "end_frame": 6926,
+   "badge": "مونتاجو وتشاملي",
+   "spokenText": "الضابط اللي كان بيدير الخطة اسمه إيوان مونتاجو، محامي قبل الحرب، ومساعد ليه اسمه تشارلز تشاملي (بتتقال «تشَملي»). الاتنين كانوا في جهاز الأمن الداخلي، وقبل كده كانوا رافضين فكرة الجثة في نوفمبر 1942 لأنها مش عملية. بعد كده رجعوا ليها.",
+   "caption": {
+    "before": "مونتاجو وتشاملي رفضوا الفكرة الأول، وبعدها رجعوا ليها.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "محامي قبل ",
+    "keyword": "الحرب",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_02.jpg",
+   "credit": "مونتاجو وتشاملي — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Charles_Cholmondeley_and_Ewen_Montagu.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 20,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 230.87,
+   "end_sec": 240.87,
+   "start_frame": 6926,
+   "end_frame": 7226,
+   "badge": "بنتلي بيرشيس",
+   "spokenText": "وكان معاهم كورونر لندن الشمالية، راجل اسمه بنتلي بيرشيس. هو اللي كان بيدوّر على جثة مناسبة، بشرط واحد: جثة محدش هيطالب بيها.",
+   "caption": {
+    "before": "الكورونر بنتلي بيرشيس دوّر على جثة محدش هيطالب بيها.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "جثة ",
+    "keyword": "محدش يطالب",
+    "after": " بيها"
+   },
+   "kind": "archive",
+   "image": "images/MC_10.jpg",
+   "credit": "لوحة مشرحة هكني — Wikimedia Commons (CC BY-SA 4.0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Mincemeat_-4.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 21,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 240.87,
+   "end_sec": 254.96,
+   "start_frame": 7226,
+   "end_frame": 7649,
+   "badge": "٤ درجات",
+   "spokenText": "وهنا تفصيلة بتوضح إن العملية دي كانت شغل ناس مدققة: بيرشيس خزّن الجثة في تلاجة على 4 درجات. مش أقل، لأن الجثة لو اتجمّدت، هيبان عليها إنها كانت مجمّدة لما تدوب.",
+   "caption": {
+    "before": "خزّن الجثة على ٤ درجات عشان متبانش مجمّدة، ولازم تتنقل في ٣ شهور.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "تلاجة ",
+    "keyword": "مش مجمّدة",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_01.jpg",
+   "credit": "سير برنارد سبيلسبري — Wellcome Collection / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:BernardSpilsbury.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 22,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 254.97,
+   "end_sec": 262.24,
+   "start_frame": 7649,
+   "end_frame": 7867,
+   "badge": "",
+   "spokenText": "وقالهم كمان إن الجثة لازم تتنقل في خلال 3 شهور، بعدها هتتحلل وتبان عليها علامات التلف.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "تلاجة ",
+    "keyword": "مش مجمّدة",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_43.jpg",
+   "credit": "جنود في الطريق لصقلية — US Army / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:45th_Infantry_Division_en_route_to_Sicily_1943.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 23,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 262.24,
+   "end_sec": 278.06,
+   "start_frame": 7867,
+   "end_frame": 8342,
+   "badge": "سير برنارد سبيلسبري",
+   "spokenText": "وسألوا طبيب شرعي مشهور، سير برنارد سبيلسبري، إيه اللي محتاجينه في الجثة عشان تخدع طبيب شرعي إسباني. قالهم حاجة مهمة: اللي بيموت في حادث طيارة في الماية مش بيموت غرقان بالضرورة، فمش لازم الرية تكون مليانة ماية.",
+   "caption": {
+    "before": "سألوا سبيلسبري، وقالهم الرية ",
+    "keyword": "مش لازم",
+    "after": " تكون مليانة ماية."
+   },
+   "title": {
+    "before": "الرية ",
+    "keyword": "مش لازم",
+    "after": " تتلى ماية"
+   },
+   "kind": "archive",
+   "image": "images/MC_03.jpg",
+   "credit": "فرانسيس هاسيلدن — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:FrancisHaselden.png",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 24,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 278.06,
+   "end_sec": 282.76,
+   "start_frame": 8342,
+   "end_frame": 8483,
+   "badge": "",
+   "spokenText": "وكمان الإسبان كاثوليك ومش بيعملوا تشريح إلا لو السبب خطير جدًا.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "الرية ",
+    "keyword": "مش لازم",
+    "after": " تتلى ماية"
+   },
+   "kind": "archive",
+   "image": "images/MC_44.jpg",
+   "credit": "سلسلة الإخلاء الطبي — IWM B 10557 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:British_Medical_Services_in_the_Second_World_War_B10557.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 25,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 282.76,
+   "end_sec": 293.87,
+   "start_frame": 8483,
+   "end_frame": 8816,
+   "badge": "ظابط أركان",
+   "spokenText": "ومونتاجو قال جملة، لما شاف الجثة، إن الراجل مش شكله ظابط قوي. بيرشيس رد عليه بجملة دخلت التاريخ: «مش لازم يبان ظابط — يكفي يبان ظابط أركان».",
+   "caption": {
+    "before": "«مش لازم يبان ظابط — يكفي يبان ",
+    "keyword": "ظابط أركان",
+    "after": "»."
+   },
+   "title": {
+    "before": "يكفي يبان ",
+    "keyword": "ظابط أركان",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_16.jpg",
+   "credit": "صورة «پام» — The National Archives WO 106/5921 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:UK_National_Archives_-_WO_1065921.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 26,
+   "part": "٣ — مين الراجل اللي في الكيس",
+   "start_sec": 293.87,
+   "end_sec": 306.69,
+   "start_frame": 8816,
+   "end_frame": 9201,
+   "badge": "ويليام مارتن",
+   "spokenText": "يعني راجل قاعد في مكتب، مش مقاتل. الجثة بقت راجل اسمه ويليام مارتن. رتبته: كابتن، شغّال مايجور بالنيابة، في مشاة البحرية الملكية، ومربوط في قيادة العمليات المشتركة. ليه الاسم ده؟",
+   "caption": {
+    "before": "الجثة بقت راجل اسمه ويليام مارتن، ",
+    "keyword": "كابتن",
+    "after": " في مشاة البحرية الملكية."
+   },
+   "title": {
+    "before": "الجثة بقت ",
+    "keyword": "كابتن",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_11.jpg",
+   "credit": "روني ريد — Wikimedia Commons (CC BY-SA 3.0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Ronnie_Reed_in_1945.jpeg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 27,
+   "part": "٤ — ويليام مارتن",
+   "start_sec": 306.7,
+   "end_sec": 326.36,
+   "start_frame": 9201,
+   "end_frame": 9791,
+   "badge": "ليه الاسم ده؟",
+   "spokenText": "لأن في البحرية الملكية كان فيه أكتر من واحد بنفس الاسم وتقريبًا نفس الرتبة، فمحدش يقدر يقول «مفيش راجل بالاسم ده». وليه مشاة البحرية؟ لأن لبسهم بيجي بمقاسات جاهزة، سهل يتجاب في الحرب، ولأن أي استفسار عن وفاته هيروح للبحرية، واللي كانت هي اللي بتدير الخطة.",
+   "caption": {
+    "before": "الاسم ده لأن البحرية كان فيها أكتر من ",
+    "keyword": "واحد",
+    "after": " بنفس الاسم والرتبة."
+   },
+   "title": {
+    "before": "أكتر من ",
+    "keyword": "واحد",
+    "after": " بنفس الاسم"
+   },
+   "kind": "archive",
+   "image": "images/MC_07.jpg",
+   "credit": "اللورد مونتباتن — IWM ART / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:INF3-8_Admiral_Lord_Louis_Mountbatten_Artist_William_Little_1939-1946.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 28,
+   "part": "٤ — ويليام مارتن",
+   "start_sec": 326.36,
+   "end_sec": 334.91,
+   "start_frame": 9791,
+   "end_frame": 10047,
+   "badge": "",
+   "spokenText": "وليه رتبة مايجور بالنيابة؟ لأنها رتبة كبيرة كفاية إن حد يسلمها جواب سري، وصغيرة كفاية إن محدش يتوقع إنه يعرفها.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "أكتر من ",
+    "keyword": "واحد",
+    "after": " بنفس الاسم"
+   },
+   "kind": "archive",
+   "image": "images/MC_45.jpg",
+   "credit": "سيراف بعد التسليم — IWM FL 3566 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:HMSM_Seraph_FL3566.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 29,
+   "part": "٤ — ويليام مارتن",
+   "start_sec": 334.91,
+   "end_sec": 350.73,
+   "start_frame": 10047,
+   "end_frame": 10522,
+   "badge": "صورة پام",
+   "spokenText": "وعشان الراجل يبقى حقيقي، عملوا له حياة كاملة في جيبه. كارنيه البحرية كان عليه صورة. جرّبوا يصوّروا الجثة، وطلع واضح إنها جثة. فدوروا على واحد شبهه، ولقوا كابتن في الجهاز اسمه روني ريد، واتصور هو باللبس العسكري.",
+   "caption": {
+    "before": "في جيبه صورة خطيبته ",
+    "keyword": "پام",
+    "after": " — والست في الصورة موظفة حقيقية اسمها چين ليزلي."
+   },
+   "title": {
+    "before": "خطيبته ",
+    "keyword": "پام",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_37.jpg",
+   "credit": "طباعة صحف في صقلية — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Typesetting_newspaper_during_Operation_Husky,_Sicily,_Italy,_1943_(24479538501).jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 30,
+   "part": "٤ — ويليام مارتن",
+   "start_sec": 350.73,
+   "end_sec": 364.84,
+   "start_frame": 10522,
+   "end_frame": 10945,
+   "badge": "",
+   "spokenText": "والكروت التلاتة — كارنيه وتصريحين — طلعوهم كإنهم بدل فاقد، ومونتاجو قعد أسابيع يفركهم في بنطلونه عشان يبقى شكلهم مستعمل. اللبس نفسه لبسه تشاملي، لأنه كان قريب من مقاس الجثة، عشان يبقى فيه تجاعيد حقيقية.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "خطيبته ",
+    "keyword": "پام",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_09.jpg",
+   "credit": "كارنيه ويليام مارتن — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Major_Martin.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 31,
+   "part": "٤ — ويليام مارتن",
+   "start_sec": 364.84,
+   "end_sec": 377.24,
+   "start_frame": 10945,
+   "end_frame": 11317,
+   "badge": "",
+   "spokenText": "والحتة الوحيدة اللي مش من مخزون الجيش كانت الملابس الداخلية، لأن الصوف كان مقنّن في إنجلترا وقتها، فاستخدموا واحد صوف نضيف كان بتاع راجل متوفي، أستاذ جامعي في أوكسفورد.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "خطيبته ",
+    "keyword": "پام",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_46.jpg",
+   "credit": "سيراف راجعة بورتسموث — IWM / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Seraphmincemeat.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 32,
+   "part": "٤ — ويليام مارتن",
+   "start_sec": 377.23,
+   "end_sec": 387.92,
+   "start_frame": 11317,
+   "end_frame": 11638,
+   "badge": "",
+   "spokenText": "وفي جيبه حطّوا حياة: - صورة خطيبته «پام». الست اللي في الصورة كانت موظفة حقيقية في الجهاز اسمها چين ليزلي، والصورة الأصلية محفوظة في الأرشيف البريطاني.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "خطيبته ",
+    "keyword": "پام",
+    "after": ""
+   },
+   "kind": "flow",
+   "clip": "flow/06_uniform_folding.mp4",
+   "clip_hint": "إيدين بتطبق بدلة عسكرية بريطانية على ترابيزة خشب في غرفة ١٩٤٣، ضوء جانبي، 16:9، ٦ ثواني",
+   "clip_seconds": 6,
+   "hold_last_frame": true,
+   "image": null,
+   "credit": "Flow — مشهد مولّد، مش أرشيفي",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 33,
+   "part": "٥ — الجواب",
+   "start_sec": 387.92,
+   "end_sec": 401.61,
+   "start_frame": 11638,
+   "end_frame": 12048,
+   "badge": "جوابين حب",
+   "spokenText": "- جوابين حب من پام. مين كتبهم بالظبط؟ فيه خلاف: فيه مصادر بتقول هيلين ليجات، مديرة القسم، وفيه مصادر بتقول پادي بينيت، وواحدة منهم قالت بعدين إنها هي اللي كتبتهم.",
+   "caption": {
+    "before": "جوابين حب من پام — فيه خلاف مين كتبهم بالظبط.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "مين ",
+    "keyword": "كتبهم؟",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_16.jpg",
+   "credit": "صورة «پام» — The National Archives WO 106/5921 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:UK_National_Archives_-_WO_1065921.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 34,
+   "part": "٥ — الجواب",
+   "start_sec": 401.61,
+   "end_sec": 410.11,
+   "start_frame": 12048,
+   "end_frame": 12303,
+   "badge": "",
+   "spokenText": "لسه محل جدل. - فاتورة خاتم خطوبة بمبلغ 53 جنيه و10 شلن و6 بنس من محل في بوند ستريت.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "مين ",
+    "keyword": "كتبهم؟",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_48.jpg",
+   "credit": "لندن وقت الحرب ١٩٤٣ — IWM D 12845 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:War_Bride-_Everyday_Life_in_Wartime_London,_March_1943_D12845.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 35,
+   "part": "٥ — الجواب",
+   "start_sec": 410.11,
+   "end_sec": 423.33,
+   "start_frame": 12303,
+   "end_frame": 12700,
+   "badge": "ورق أبوه",
+   "spokenText": "- جواب من بنك لويدز بيطالب بسداد سحب على المكشوف بمبلغ 79 جنيه و19 شلن و2 بنس. - جواب من أبوه، راجل إنجليزي قديم متزمت، ومعاه ورقة من محامي العيلة.",
+   "caption": {
+    "before": "جواب من ",
+    "keyword": "أبوه",
+    "after": "، راجل إنجليزي قديم متزمت، ومعاه ورقة من محامي العيلة."
+   },
+   "title": {
+    "before": "جواب من ",
+    "keyword": "أبوه",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_08.jpg",
+   "credit": "اللفتنانت جنرال أرشيبالد ناي — IWM ART LD 3205 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Lieutenant-general_a_E_Nye,_Cb,_Mc_Art.IWMARTLD3205.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 36,
+   "part": "٥ — الجواب",
+   "start_sec": 423.34,
+   "end_sec": 434.2,
+   "start_frame": 12700,
+   "end_frame": 13026,
+   "badge": "",
+   "spokenText": "- فاتورة قميص من جيفز، وتذاكر مسرح، وفاتورة 4 ليالي في نادي البحرية والجيش. - طوابع، وعلبة كبريت، وقلم رصاص صغير، ومفاتيح، وميدالية القديس كريستوفر.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "جواب من ",
+    "keyword": "أبوه",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_40.jpg",
+   "credit": "الجيش البريطاني في صقلية — IWM NA 5666 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_British_Army_in_Sicily_1943_NA5666.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 37,
+   "part": "٥ — الجواب",
+   "start_sec": 434.2,
+   "end_sec": 443.64,
+   "start_frame": 13026,
+   "end_frame": 13309,
+   "badge": "خط زمني",
+   "spokenText": "وكل التفاصيل دي كانت بتتجمّع مع بعضها عشان تعمل خط زمني: الراجل ده كان في لندن من 18 لـ24 أبريل.",
+   "caption": {
+    "before": "كل التفاصيل دي كانت بتعمل خط زمني: الراجل كان في لندن من ",
+    "keyword": "١٨",
+    "after": " لـ٢٤ أبريل."
+   },
+   "title": {
+    "before": "لندن من ",
+    "keyword": "١٨",
+    "after": " لـ٢٤ أبريل"
+   },
+   "kind": "archive",
+   "image": "images/MC_19.jpg",
+   "credit": "جوه غواصة سيراف — IWM A 26391 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:With_HM_Submarine_Seraph._6_and_7_November_1944,_Holyhead_Harbour._A26391.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 38,
+   "part": "٥ — الجواب",
+   "start_sec": 443.64,
+   "end_sec": 454.97,
+   "start_frame": 13309,
+   "end_frame": 13649,
+   "badge": "اختبار الحبر",
+   "spokenText": "وفيه تفصيلة تانية: مونتاجو طلب من علماء الجهاز يجرّبوا أحبار مختلفة عشان يعرفوا أنهي حبر بيفضل مقروء بعد ما الورق يغرق في ماية بحر.",
+   "caption": {
+    "before": "جرّبوا أحبار مختلفة، عشان يعرفوا أنهي ",
+    "keyword": "حبر",
+    "after": " يفضل مقروء بعد الغرق."
+   },
+   "title": {
+    "before": "أنهي ",
+    "keyword": "حبر",
+    "after": " يفضل مقروء"
+   },
+   "kind": "archive",
+   "image": "images/MC_02.jpg",
+   "credit": "مونتاجو وتشاملي — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Charles_Cholmondeley_and_Ewen_Montagu.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 39,
+   "part": "٥ — الجواب",
+   "start_sec": 454.97,
+   "end_sec": 459.69,
+   "start_frame": 13649,
+   "end_frame": 13791,
+   "badge": "الحياة دي مسرح",
+   "spokenText": "الحياة دي كلها كانت مسرح. الجواب هو اللي كان الشغل.",
+   "caption": {
+    "before": "الحياة دي كانت مسرح — الجواب هو اللي كان ",
+    "keyword": "الشغل",
+    "after": "."
+   },
+   "title": {
+    "before": "الجواب هو ",
+    "keyword": "الشغل",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_15.jpg",
+   "credit": "إنزال صقلية — IWM A 17916 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Troops_from_51st_Highland_Division_unloading_stores_from_tank_landing_craft_on_the_opening_day_of_the_Allied_invasion_of_Sicily,_10_July_1943._A17916.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 40,
+   "part": "٥ — الجواب",
+   "start_sec": 459.69,
+   "end_sec": 476.69,
+   "start_frame": 13791,
+   "end_frame": 14301,
+   "badge": "٣ شروط",
+   "spokenText": "مونتاجو حدّد 3 شروط للجواب: إن الهدف يتقال بشكل عابر بس واضح، وإن صقلية تتحط كهدف تمويه مع هدف تاني، وإن الجواب يبقى مراسلة غير رسمية — يعني حاجة مش المفروض تتبعت بالبريد الدبلوماسي ولا بالبرقيات المشفرة.",
+   "caption": {
+    "before": "٣ شروط: الهدف يتقال عابر بس واضح، وصقلية تتحط كهدف تمويه.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "عابر ",
+    "keyword": "وواضح",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_03.jpg",
+   "credit": "فرانسيس هاسيلدن — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:FrancisHaselden.png",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 41,
+   "part": "٥ — الجواب",
+   "start_sec": 476.69,
+   "end_sec": 488.02,
+   "start_frame": 14301,
+   "end_frame": 14641,
+   "badge": "ناي للكسندر",
+   "spokenText": "الجواب الرئيسي كتبه اللفتنانت جنرال سير أرشيبالد ناي، نايب رئيس هيئة الأركان الإمبراطورية، للجنرال سير هارولد ألكسندر، قائد مجموعة الجيوش الـ18 في شمال أفريقيا.",
+   "caption": {
+    "before": "الجواب الرئيسي كتبه ",
+    "keyword": "ناي",
+    "after": " للجنرال ألكسندر بإيده."
+   },
+   "title": {
+    "before": "كتبه ",
+    "keyword": "ناي",
+    "after": " بإيده"
+   },
+   "kind": "archive",
+   "image": "images/MC_21.jpg",
+   "credit": "هتلر ودونيتز — German Federal Archives / Wikimedia Commons (CC0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_Karl_D%C3%B6nitz_1943.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 42,
+   "part": "٥ — الجواب",
+   "start_sec": 488.03,
+   "end_sec": 499.36,
+   "start_frame": 14641,
+   "end_frame": 14981,
+   "badge": "",
+   "spokenText": "ناي كتبه بإيده، وكتب فيه حاجات حقيقية مملة عشان يبقى طبيعي: شكوى من ميداليات أمريكية بتتوزّع على عساكر بريطانيين، وتعيين قائد جديد لحرس الملكة.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "كتبه ",
+    "keyword": "ناي",
+    "after": " بإيده"
+   },
+   "kind": "archive",
+   "image": "images/MC_47.jpg",
+   "credit": "مكتب حكومي بريطاني ١٩٤٣ — IWM D 12912 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_work_of_the_Ministry_of_Information_during_the_Second_World_War,_1943_D12912.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 43,
+   "part": "٦ — الرحلة وإسبانيا",
+   "start_sec": 499.36,
+   "end_sec": 518.39,
+   "start_frame": 14981,
+   "end_frame": 15552,
+   "badge": "الهجوم في اليونان",
+   "spokenText": "وبين السطور، الجملة المهمة: إن عندهم معلومات إن الألمان بيقوّوا دفاعاتهم في اليونان وكريت، وإن القيادة قررت تدعيم الفرقة الخامسة بلواء إضافي للهجوم على الشاطئ جنوب رأس أراكسوس، وتدعيم الفرقة 56 في كالاماتا.",
+   "caption": {
+    "before": "بين السطور: الهجوم ",
+    "keyword": "في اليونان",
+    "after": "، وصقلية هدف تمويه."
+   },
+   "title": {
+    "before": "الهجوم ",
+    "keyword": "في اليونان",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_27.jpg",
+   "credit": "كسلرنج — German Federal Archives / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R93434,_Albert_Kesselring_(cropped)(2)(b).jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 44,
+   "part": "٦ — الرحلة وإسبانيا",
+   "start_sec": 518.39,
+   "end_sec": 525.31,
+   "start_frame": 15552,
+   "end_frame": 15759,
+   "badge": "",
+   "spokenText": "يعني: الهجوم في اليونان. وصقلية وجزر الدوديكانيز اتقال عليهم إنهم «أهداف تمويه».",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "الهجوم ",
+    "keyword": "في اليونان",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_36.jpg",
+   "credit": "الجنرال ألكسندر — IWM ART LD 5916 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Copy_by_John_Leigh-Pemberton_of_a_portrait_by_Sir_Oswald_Birley.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 45,
+   "part": "٦ — الرحلة وإسبانيا",
+   "start_sec": 525.31,
+   "end_sec": 538.58,
+   "start_frame": 15759,
+   "end_frame": 16157,
+   "badge": "نكتة السردين",
+   "spokenText": "وفيه جواب تاني من اللورد مونتباتن للأدميرال كننجهام، وفيه نكتة بايخة عن السردين — حطها مونتاجو عن قصد عشان الألمان يفتكروا إنها إشارة لسردينيا.",
+   "caption": {
+    "before": "وجواب تاني من ",
+    "keyword": "مونتباتن",
+    "after": "، فيه نكتة عن السردين — إشارة لسردينيا."
+   },
+   "title": {
+    "before": "جواب ",
+    "keyword": "مونتباتن",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_26.jpg",
+   "credit": "رومل — German Federal Archives / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J16362,_Erwin_Rommel.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 46,
+   "part": "٦ — الرحلة وإسبانيا",
+   "start_sec": 538.58,
+   "end_sec": 550.12,
+   "start_frame": 16157,
+   "end_frame": 16504,
+   "badge": "الرمشة",
+   "spokenText": "وكان فيه تفصيلة صغيرة جدًا، وهي اللي بقت أشهر تفصيلة في الحكاية: حطّوا رَمشة واحدة جوّه الجواب نفسه، بين الورق.",
+   "caption": {
+    "before": "حطّوا رَمشة واحدة ",
+    "keyword": "جوّه الجواب",
+    "after": "، عشان يعرفوا لو اتفتح."
+   },
+   "title": {
+    "before": "رمشة ",
+    "keyword": "جوّه الجواب",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_39.jpg",
+   "credit": "صفحة أولى لصحيفة أمريكية ٢ أغسطس ١٩٤٣ — St. Louis Post-Dispatch / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:St._Louis_Post-Dispatch_of_St._Louis,_Missouri_on_August_2,_1943.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 47,
+   "part": "٦ — الرحلة وإسبانيا",
+   "start_sec": 550.11,
+   "end_sec": 561.65,
+   "start_frame": 16503,
+   "end_frame": 16850,
+   "badge": "",
+   "spokenText": "عشان لما الإسبان يفتحوا الجواب ويرجّعوه، غياب الرمشة يقول للبريطانيين إنه اتفتح. في الفجر يوم 17 أبريل 1943، لبّسوا الجثة.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "رمشة ",
+    "keyword": "جوّه الجواب",
+    "after": ""
+   },
+   "kind": "generated",
+   "image": "gen/GN_03.jpg",
+   "image_desc": "كلوز-أب لمظروف مفتوح وورق مطوي ورمشة واحدة",
+   "credit": "صورة مولّدة (Nano Banana 3) — مش أرشيفية، بنفس معالجة الحبيبة الأرشيفية"
+  },
+  {
+   "id": 48,
+   "part": "٦ — الرحلة وإسبانيا",
+   "start_sec": 561.65,
+   "end_sec": 573.19,
+   "start_frame": 16850,
+   "end_frame": 17196,
+   "badge": "الرجلين متجمّدين",
+   "spokenText": "وحصلت مشكلة تافهة كانت هتقلب العملية: الرجلين كانوا متجمّدين، فمش عارفين يلبّسوه الجزمة. جابوا دفاية كهربا، فوّتوا الرجلين شوية، ولبّسوه.",
+   "caption": {
+    "before": "الرجلين كانوا متجمّدين، فجابوا دفاية ",
+    "keyword": "كهربا",
+    "after": " ولبّسوه."
+   },
+   "title": {
+    "before": "دفاية ",
+    "keyword": "كهربا",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_19.jpg",
+   "credit": "جوه غواصة سيراف — IWM A 26391 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:With_HM_Submarine_Seraph._6_and_7_November_1944,_Holyhead_Harbour._A26391.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 49,
+   "part": "٦ — الرحلة وإسبانيا",
+   "start_sec": 573.18,
+   "end_sec": 589.91,
+   "start_frame": 17195,
+   "end_frame": 17697,
+   "badge": "٩ كيلو ونص تلج جاف",
+   "spokenText": "حطّوا الجثة في أسطوانة معدن، وحطّوا معاها 9 كيلو ونص تلج جاف. التلج الجاف لما بيتبخّر بيملا الأسطوانة بثاني أكسيد الكربون، وده بيطرد الأكسجين ويحفظ الجثة من غير تلاجة.",
+   "caption": {
+    "before": "حطّوا الجثة في أسطوانة ",
+    "keyword": "معدن",
+    "after": "، ومعاها ٩ كيلو ونص تلج جاف."
+   },
+   "title": {
+    "before": "أسطوانة ",
+    "keyword": "معدن",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_38.jpg",
+   "credit": "شاطئ جيلا — US Coast Guard / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:U.S.C.G._photographer_William_Forsythe_on_beach_at_Gela,_Sicily,_1943_(22583650856).jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 50,
+   "part": "٦ — الرحلة وإسبانيا",
+   "start_sec": 589.91,
+   "end_sec": 609.52,
+   "start_frame": 17697,
+   "end_frame": 18286,
+   "badge": "جهاز أرصاد سري",
+   "spokenText": "الأسطوانة اتحمّلت في عربية نقل، والسواق كان بطل سباقات قبل الحرب، ومونتاجو وتشاملي قعدوا في الضهر، وساقوا الليل كله لحد ميناء جرينوك في اسكتلندا. هناك الأسطوانة طلعت على غواصة اسمها إتش إم إس سيراف.",
+   "caption": {
+    "before": "قائد الغواصة قال للبحارة إن الأسطوانة فيها جهاز أرصاد جوية سري.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "الأسطوانة ",
+    "keyword": "فيها إيه؟",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_33.jpg",
+   "credit": "جرحى صقلية — NARA / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Private_Roy_W._Humphrey_of_Toledo,_Ohio_is_being_given_blood_plasma_after_he_was_wounded_by_shrapnel_in_Sicily_on_8-9-43_-_NARA_-_197268.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 51,
+   "part": "٦ — الرحلة وإسبانيا",
+   "start_sec": 609.52,
+   "end_sec": 627.4,
+   "start_frame": 18286,
+   "end_frame": 18822,
+   "badge": "",
+   "spokenText": "قائد الغواصة، اللفتنانت بيل چيويل، قال للبحارة إن الأسطوانة فيها جهاز أرصاد جوية سري. الغواصة طلعت في 19 أبريل، واتقصفوا مرتين في الطريق، ووصلوا قريب من خليج ويلفا في 29 أبريل.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "الأسطوانة ",
+    "keyword": "فيها إيه؟",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_21.jpg",
+   "credit": "هتلر ودونيتز — German Federal Archives / Wikimedia Commons (CC0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_Karl_D%C3%B6nitz_1943.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 52,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 627.4,
+   "end_sec": 643.92,
+   "start_frame": 18822,
+   "end_frame": 19318,
+   "badge": "٤:١٥ الفجر",
+   "spokenText": "الساعة 4:15 الفجر يوم 30 أبريل، طلعت الغواصة على السطح. طلّعوا الأسطوانة، ونزّلوا الجثة في الماية. چيويل قرأ مزمور 39، وأمر إن المحرّكات تلف لورا عشان الدفع يودّي الجثة ناحية الشط.",
+   "caption": {
+    "before": "الساعة ٤:١٥ الفجر، نزّلوا الجثة ",
+    "keyword": "في الماية",
+    "after": "."
+   },
+   "title": {
+    "before": "الجثة ",
+    "keyword": "في الماية",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_35.jpg",
+   "credit": "بانتليريا — IWM CNA 902 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_island_of_Pantelleria_in_the_Mediterranean,_wreathed_in_smoke_from_bursting_bombs_during_the_Allied_bombardment_of_June_1943._CNA902.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 53,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 643.92,
+   "end_sec": 650.12,
+   "start_frame": 19318,
+   "end_frame": 19504,
+   "badge": "",
+   "spokenText": "وبعدها مشوا 19 كيلومتر لجوه، غرقوا الأسطوانة الفاضية بالرصاص، ولما مشيتش، فخّخوها.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "الجثة ",
+    "keyword": "في الماية",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_27.jpg",
+   "credit": "كسلرنج — German Federal Archives / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R93434,_Albert_Kesselring_(cropped)(2)(b).jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 54,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 650.12,
+   "end_sec": 657.87,
+   "start_frame": 19504,
+   "end_frame": 19736,
+   "badge": "٩:٣٠ الصبح",
+   "spokenText": "وفي الساعة 9:30 الصبح، صياد لقى الجثة. العساكر الإسبان خدوها لويلفا، وسلّموها لقاضي بحري.",
+   "caption": {
+    "before": "الساعة ٩:٣٠ الصبح، صياد لقى الجثة، والعساكر خدوها لويلفا.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "صياد ",
+    "keyword": "لقاها",
+    "after": ""
+   },
+   "kind": "flow",
+   "clip": "flow/03_body_found_beach.mp4",
+   "clip_hint": "جندي إسباني بيلاقي جثة راجل ببدلة عسكرية على شاطئ رملي وقت الفجر، كادر واسع من بعيد، 16:9، 6 ثواني، من غير وش واضح",
+   "clip_seconds": 6,
+   "hold_last_frame": true,
+   "image": null,
+   "credit": "Flow — مشهد مولّد، مش أرشيفي",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 55,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 657.86,
+   "end_sec": 673.87,
+   "start_frame": 19736,
+   "end_frame": 20216,
+   "badge": "البريطانيين بيمثّلوا",
+   "spokenText": "وهنا الجزء اللي الناس مش بتشوفه: البريطانيين كانوا بيمثّلوا. القنصل البريطاني في ويلفا، فرانسيس هاسيلدن، والملحق البحري في مدريد، آلان هيلجارث، قعدوا يتبادلوا برقيات مشفّرة — وكانوا عارفين إن الألمان فكّوا الشفرة.",
+   "caption": {
+    "before": "البريطانيين كانوا بيمثّلوا، وبيتبادلوا برقيات عارفين إن الألمان فكّوها.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "برقيات ",
+    "keyword": "مشفّرة",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_32.jpg",
+   "credit": "مشاة في صقلية — IWM NA 5413 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Men_of_the_6th_Battalion,_The_Royal_Inniskilling_Fusiliers,_78th_Division,_await_orders_to_move_into_Centuripe,_Sicily,_2_August_1943._NA5413.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 56,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 673.87,
+   "end_sec": 682.13,
+   "start_frame": 20216,
+   "end_frame": 20464,
+   "badge": "",
+   "spokenText": "والبرقيات دي كانت كلها بتقول نفس الحكاية: لازم نستعيد الشنطة بأي تمن، اللي فيها مهم جدًا.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "برقيات ",
+    "keyword": "مشفّرة",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_28.jpg",
+   "credit": "هتلر ودونيتز ٢ — German Federal Archives / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-V00538-3,_Karl_D%C3%B6nitz,_Adolf_Hitler.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 57,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 682.13,
+   "end_sec": 699.17,
+   "start_frame": 20464,
+   "end_frame": 20975,
+   "badge": "١ مايو",
+   "spokenText": "يوم 1 مايو الساعة 12 الظهر، عملوا تشريح. هاسيلدن كان حاضر، وعشان يقلل فرصة إن الدكتورين الإسبان يكتشفوا إن الجثة عمرها 3 شهور، سألهم في الحر والريحة: ما نقفل التشريح ونروح نتغدى؟ وافقوا.",
+   "caption": {
+    "before": "يوم ١ مايو عملوا تشريح، وهاسيلدن سألهم: ما نقفل ونروح نتغدى؟",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "تشريح ",
+    "keyword": "في الحر",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_15.jpg",
+   "credit": "إنزال صقلية — IWM A 17916 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Troops_from_51st_Highland_Division_unloading_stores_from_tank_landing_craft_on_the_opening_day_of_the_Allied_invasion_of_Sicily,_10_July_1943._A17916.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 58,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 699.17,
+   "end_sec": 705.37,
+   "start_frame": 20975,
+   "end_frame": 21161,
+   "badge": "شهادة وفاة",
+   "spokenText": "ووقّعوا شهادة وفاة باسم المايجور ويليام مارتن، والسبب: «اختناق بالغرق في البحر».",
+   "caption": {
+    "before": "وقّعوا شهادة وفاة باسم المايجور ويليام مارتن، والسبب اختناق ",
+    "keyword": "بالغرق",
+    "after": "."
+   },
+   "title": {
+    "before": "اختناق ",
+    "keyword": "بالغرق",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_13.jpg",
+   "credit": "أدميرال في المخابرات البحرية — IWM A 20777 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_Royal_Navy_during_the_Second_World_War_A20777.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 59,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 705.37,
+   "end_sec": 722.41,
+   "start_frame": 21161,
+   "end_frame": 21672,
+   "badge": "٢ مايو",
+   "spokenText": "يوم 2 مايو دفنوه باسم ويليام مارتن، بمراسم عسكرية كاملة، في قسم سان ماركو في مقبرة نيسترا سينيورا دي لا سوليداد في ويلفا. ولسه مدفون هناك لحد النهاردة. أما الشنطة، فالبحرية الإسبانية مسكتمها.",
+   "caption": {
+    "before": "يوم ٢ مايو دفنوه ",
+    "keyword": "بمراسم",
+    "after": " عسكرية في ويلفا."
+   },
+   "title": {
+    "before": "دفنوه ",
+    "keyword": "بمراسم",
+    "after": " عسكرية"
+   },
+   "kind": "archive",
+   "image": "images/MC_18.jpg",
+   "credit": "قبر ويليام مارتن في ويلفا — Wikimedia Commons (GFDL)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:William_Martin.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 60,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 722.41,
+   "end_sec": 728.61,
+   "start_frame": 21672,
+   "end_frame": 21858,
+   "badge": "٥ مايو",
+   "spokenText": "يوم 5 مايو، في سان فيرناندو، اتصوّرت الورق من غير ما تتفتح.",
+   "caption": {
+    "before": "يوم ٥ مايو الورق ",
+    "keyword": "اتصوّر",
+    "after": " في سان فيرناندو من غير ما يتفتح."
+   },
+   "title": {
+    "before": "الورق ",
+    "keyword": "اتصوّر",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_22.jpg",
+   "credit": "جنود في صقلية — IWM TR 1247 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:An_Eighth_Army_soldier_enjoys_being_fed_grapes_by_a_local_girl_in_Sicily,_August_1943._TR1247.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 61,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 728.6,
+   "end_sec": 739.96,
+   "start_frame": 21858,
+   "end_frame": 22199,
+   "badge": "كولنتال",
+   "spokenText": "وبعدها بواحد من كبار عملاء الألمان في إسبانيا، كارل-إريش كولنتال، طلب من رئيس المخابرات العسكرية الألمانية، الأدميرال كاناريس، إنه يتدخّل شخصيًا.",
+   "caption": {
+    "before": "كولنتال طلب من ",
+    "keyword": "كاناريس",
+    "after": " يتدخّل شخصيًا عند الإسبان."
+   },
+   "title": {
+    "before": "طلب ",
+    "keyword": "كاناريس",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_28.jpg",
+   "credit": "هتلر ودونيتز ٢ — German Federal Archives / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-V00538-3,_Karl_D%C3%B6nitz,_Adolf_Hitler.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 62,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 739.96,
+   "end_sec": 749.77,
+   "start_frame": 22199,
+   "end_frame": 22493,
+   "badge": "سيخ رفيع",
+   "spokenText": "الإسبان عملوا حاجة عبقرية: لفّوا الورق المبلول حوالين سيخ رفيع، وشالوه من بين ظهر الظرف وشمع القفل لسه مقفول.",
+   "caption": {
+    "before": "الإسبان لفّوا الورق حوالين سيخ رفيع وشالوه من ",
+    "keyword": "الظرف",
+    "after": "."
+   },
+   "title": {
+    "before": "شالوه من ",
+    "keyword": "الظرف",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_24.jpg",
+   "credit": "كورسك — German Federal Archives / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101III-Zschaeckel-206-35,_Schlacht_um_Kursk,_Panzer_VI_(Tiger_I).jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 63,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 749.77,
+   "end_sec": 757.52,
+   "start_frame": 22493,
+   "end_frame": 22726,
+   "badge": "الرمشة راحت",
+   "spokenText": "نشّفوا الورق، صوّروه، وبعدها نقعوه في ماية مالحّة 24 ساعة، ورجّعوه. بس الرمشة كانت راحت.",
+   "caption": {
+    "before": "نشّفوا الورق وصوّروه ورجّعوه — بس الرمشة ",
+    "keyword": "كانت راحت",
+    "after": "."
+   },
+   "title": {
+    "before": "الرمشة ",
+    "keyword": "كانت راحت",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_41.jpg",
+   "credit": "حملة صقلية ١٩٤٣ — IWM CNA 1075 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_Campaign_in_Sicily_1943_CNA1075_(cropped).jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 64,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 757.52,
+   "end_sec": 763.2,
+   "start_frame": 22726,
+   "end_frame": 22896,
+   "badge": "٨ مايو",
+   "spokenText": "المعلومات وصلت للألمان يوم 8 مايو، وكولنتال أخد الورق بنفسه لألمانيا.",
+   "caption": {
+    "before": "المعلومات ",
+    "keyword": "وصلت",
+    "after": " للألمان يوم ٨ مايو، وكولنتال أخدها لألمانيا بنفسه."
+   },
+   "title": {
+    "before": "المعلومات ",
+    "keyword": "وصلت",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_42.jpg",
+   "credit": "مراكب إنزال على شاطئ جيلا — US Coast Guard / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:26-G-1788_Sicily_Invasion,_July_1943.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 65,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 763.2,
+   "end_sec": 777.93,
+   "start_frame": 22896,
+   "end_frame": 23338,
+   "badge": "١١ مايو",
+   "spokenText": "يوم 11 مايو رجعوا الشنطة للبريطانيين. في لندن فحصوا الورق: الرمشة مش موجودة، ألياف الورق متضررة من ثنية زيادة، والورق نشّف وهو ملفوف — يعني اتشال من الظرف واتقرا.",
+   "caption": {
+    "before": "يوم ١١ مايو الشنطة ",
+    "keyword": "رجعت",
+    "after": " للبريطانيين، والرمشة مش موجودة."
+   },
+   "title": {
+    "before": "الشنطة ",
+    "keyword": "رجعت",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_25.jpg",
+   "credit": "كاناريس — German Federal Archives / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1979-013-43,_Wilhelm_Canaris.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 66,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 777.93,
+   "end_sec": 791.08,
+   "start_frame": 23338,
+   "end_frame": 23732,
+   "badge": "حركة معاكسة",
+   "spokenText": "لكنهم عملوا حركة معاكسة: بعتوا برقية مشفّرة تاني لهاسيلدن بيقولوا فيها إن الظرف اتفحص وطلع مقفول، وسرّبوها للإسبان الموالين للألمان. عشان لو الألمان شكّوا، يطمنوا.",
+   "caption": {
+    "before": "بعتوا برقية تقول إن الظرف مقفول، وسرّبوها للإسبان الموالين للألمان.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "برقية ",
+    "keyword": "كذّابة",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_43.jpg",
+   "credit": "جنود في الطريق لصقلية — US Army / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:45th_Infantry_Division_en_route_to_Sicily_1943.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 67,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 791.08,
+   "end_sec": 804.76,
+   "start_frame": 23732,
+   "end_frame": 24143,
+   "badge": "١٤ مايو",
+   "spokenText": "يوم 14 مايو، وحدة فك الشفرة البريطانية في بليتشلي پارك فكّت رسالة ألمانية اتبعتت يوم 12 مايو: الإنزال في البلقان، وصقلية مجرد هجوم تمويهي على الدوديكانيز.",
+   "caption": {
+    "before": "يوم ١٤ مايو بليتشلي پارك فكّت رسالة ",
+    "keyword": "ألمانية",
+    "after": ": الإنزال في البلقان."
+   },
+   "title": {
+    "before": "رسالة ",
+    "keyword": "ألمانية",
+    "after": " مفكوكة"
+   },
+   "kind": "archive",
+   "image": "images/MC_37.jpg",
+   "credit": "طباعة صحف في صقلية — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Typesetting_newspaper_during_Operation_Husky,_Sicily,_Italy,_1943_(24479538501).jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 68,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 804.75,
+   "end_sec": 821.58,
+   "start_frame": 24142,
+   "end_frame": 24647,
+   "badge": "هوليس لتشرشل",
+   "spokenText": "وفي نفس اليوم، بريجادير ليزلي هوليس بعت لتشرشل، اللي كان في أمريكا، جملة واحدة: «اللحم المفروم اتبلع بالسنارة والخيط والطعم — من الناس الصح، وبحسب أحسن معلوماتنا هما فعلًا هيتصرفوا على الأساس ده».",
+   "caption": {
+    "before": "هوليس بعت لتشرشل: اللحم المفروم ",
+    "keyword": "اتبلع",
+    "after": " بالسنارة والخيط والطعم."
+   },
+   "title": {
+    "before": "اللحم المفروم ",
+    "keyword": "اتبلع",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_50.jpg",
+   "credit": "تشرشل وروزفلت ١٩٤٣ — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Churchill_and_Roosevelt_1943.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 69,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 821.59,
+   "end_sec": 834.21,
+   "start_frame": 24648,
+   "end_frame": 25026,
+   "badge": "دونيتز مع هتلر",
+   "spokenText": "وفي نفس اليوم كمان، الأدميرال دونيتز قعد مع هتلر وحكى اللي قاله له: «الفوهرر مش موافق على إن صقلية هي المكان الأكثر احتمالًا للإنزال.",
+   "caption": {
+    "before": "دونيتز حكى لهتلر، وهتلر لسه ",
+    "keyword": "مش مقتنع",
+    "after": " إن صقلية هي الهدف."
+   },
+   "title": {
+    "before": "هتلر ",
+    "keyword": "مش مقتنع",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_39.jpg",
+   "credit": "صفحة أولى لصحيفة أمريكية ٢ أغسطس ١٩٤٣ — St. Louis Post-Dispatch / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:St._Louis_Post-Dispatch_of_St._Louis,_Missouri_on_August_2,_1943.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 70,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 834.21,
+   "end_sec": 842.1,
+   "start_frame": 25026,
+   "end_frame": 25263,
+   "badge": "",
+   "spokenText": "وكمان بيعتقد إن الأمر الأنجلوسكسوني اللي اتلقط بيأكد إن الهجوم الرئيسي هيكون على سردينيا والبيلوبونيز».",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "هتلر ",
+    "keyword": "مش مقتنع",
+    "after": ""
+   },
+   "kind": "generated",
+   "image": "gen/GN_04.jpg",
+   "image_desc": "ضابطان ألمان في غرفة خرائط، واحد قاعد على مكتب",
+   "credit": "صورة مولّدة (Nano Banana 3) — مش أرشيفية، بنفس معالجة الحبيبة الأرشيفية"
+  },
+  {
+   "id": 71,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 842.1,
+   "end_sec": 851.04,
+   "start_frame": 25263,
+   "end_frame": 25531,
+   "badge": "بالأرقام",
+   "spokenText": "وبعدها اللي حصل بالأرقام: - الفرقة المدرعة الأولى، من أقوى الفرق الألمانية، اتنقلت من فرنسا لتسالونيكي في اليونان.",
+   "caption": {
+    "before": "الفرقة ",
+    "keyword": "المدرعة الأولى",
+    "after": " اتنقلت من فرنسا لتسالونيكي."
+   },
+   "title": {
+    "before": "الفرقة ",
+    "keyword": "المدرعة الأولى",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_44.jpg",
+   "credit": "سلسلة الإخلاء الطبي — IWM B 10557 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:British_Medical_Services_in_the_Second_World_War_B10557.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 72,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 851.04,
+   "end_sec": 855.77,
+   "start_frame": 25531,
+   "end_frame": 25673,
+   "badge": "سردينيا",
+   "spokenText": "- قوات سردينيا اتضاعفت لـ10,000 جندي، ومعاهم طيارات مقاتلة.",
+   "caption": {
+    "before": "قوات سردينيا ",
+    "keyword": "اتضاعفت",
+    "after": " لـ١٠ آلاف جندي، ومعاهم طيارات مقاتلة."
+   },
+   "title": {
+    "before": "القوات ",
+    "keyword": "اتضاعفت",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_34.jpg",
+   "credit": "خريطة صقلية — Wikimedia Commons (CC BY-SA 4.0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Sicily_Map.png",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 73,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 855.78,
+   "end_sec": 859.46,
+   "start_frame": 25673,
+   "end_frame": 25784,
+   "badge": "زوارق الطوربيد",
+   "spokenText": "- زوارق الطوربيد اتنقلت من صقلية لجزر اليونان.",
+   "caption": {
+    "before": "زوارق الطوربيد اتنقلت من ",
+    "keyword": "صقلية",
+    "after": " لجزر اليونان."
+   },
+   "title": {
+    "before": "اتنقلت من ",
+    "keyword": "صقلية",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_07.jpg",
+   "credit": "اللورد مونتباتن — IWM ART / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:INF3-8_Admiral_Lord_Louis_Mountbatten_Artist_William_Little_1939-1946.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 74,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 859.46,
+   "end_sec": 866.3,
+   "start_frame": 25784,
+   "end_frame": 25989,
+   "badge": "٨ فرق في اليونان",
+   "spokenText": "- 7 فرق اتنقلت لليونان، فبقى عندهم 8. و10 فرق في البلقان، فبقوا 18.",
+   "caption": {
+    "before": "٧ فرق ",
+    "keyword": "اتنقلت",
+    "after": " لليونان فبقوا ٨، و١٠ في البلقان فبقوا ١٨."
+   },
+   "title": {
+    "before": "٧ فرق ",
+    "keyword": "اتنقلت",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_06.jpg",
+   "credit": "غواصة سيراف في الميناء — Wikimedia Commons (CC BY-SA 2.0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:HMS_Seraph_(9902992724).jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 75,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 866.3,
+   "end_sec": 869.46,
+   "start_frame": 25989,
+   "end_frame": 26084,
+   "badge": "١٠ يوليو",
+   "spokenText": "يوم 10 يوليو، الحلفاء نزلوا صقلية.",
+   "caption": {
+    "before": "يوم ١٠ يوليو الحلفاء ",
+    "keyword": "نزلوا",
+    "after": " صقلية."
+   },
+   "title": {
+    "before": "الحلفاء ",
+    "keyword": "نزلوا",
+    "after": " صقلية"
+   },
+   "kind": "flow",
+   "clip": "flow/04_troops_landing_sicily.mp4",
+   "clip_hint": "جنود حلفاء بينزلوا من مراكب إنزال على شاطئ صقلية ١٩٤٣، دخان في الخلفية، 16:9، 6 ثواني",
+   "clip_seconds": 6,
+   "hold_last_frame": true,
+   "image": null,
+   "credit": "Flow — مشهد مولّد، مش أرشيفي",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 76,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 869.45,
+   "end_sec": 883.65,
+   "start_frame": 26084,
+   "end_frame": 26510,
+   "badge": "بعد ٤ ساعات",
+   "spokenText": "وبعد 4 ساعات من بداية الإنزال، 21 طيارة سابت صقلية وراحت تدعّم سردينيا. يعني هتلر، وهو شايف الإنزال بيحصل بعينه، لسه مقتنع إن ده مش الإنزال الحقيقي.",
+   "caption": {
+    "before": "بعد ٤ ساعات، ٢١ طيارة ",
+    "keyword": "سابت",
+    "after": " صقلية وراحت تدعّم سردينيا."
+   },
+   "title": {
+    "before": "٢١ طيارة ",
+    "keyword": "سابت",
+    "after": " صقلية"
+   },
+   "kind": "archive",
+   "image": "images/MC_12.jpg",
+   "credit": "طائرات شراعية قبل صقلية — IWM CNA 1002 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_Campaign_in_Sicily_1943_CNA1002.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 77,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 883.65,
+   "end_sec": 889.44,
+   "start_frame": 26510,
+   "end_frame": 26683,
+   "badge": "آخر يوليو",
+   "spokenText": "وفي آخر يوليو، بعت رومل لتسالونيكي عشان يستعد للدفاع عن المنطقة.",
+   "caption": {
+    "before": "في آخر يوليو بعتوا رومل لتسالونيكي يستعد للدفاع.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "رومل ",
+    "keyword": "اتبعته",
+    "after": " لتسالونيكي"
+   },
+   "kind": "archive",
+   "image": "images/MC_26.jpg",
+   "credit": "رومل — German Federal Archives / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J16362,_Erwin_Rommel.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 78,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 889.44,
+   "end_sec": 893.6,
+   "start_frame": 26683,
+   "end_frame": 26808,
+   "badge": "١٧ أغسطس",
+   "spokenText": "وصقلية سقطت يوم 17 أغسطس، بعد 38 يوم قتال.",
+   "caption": {
+    "before": "صقلية سقطت يوم ١٧ أغسطس بعد ٣٨ يوم ",
+    "keyword": "قتال",
+    "after": "."
+   },
+   "title": {
+    "before": "٣٨ يوم ",
+    "keyword": "قتال",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_38.jpg",
+   "credit": "شاطئ جيلا — US Coast Guard / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:U.S.C.G._photographer_William_Forsythe_on_beach_at_Gela,_Sicily,_1943_(22583650856).jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 79,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 893.6,
+   "end_sec": 911.63,
+   "start_frame": 26808,
+   "end_frame": 27349,
+   "badge": "٢٠٠ ألف إيطالي",
+   "spokenText": "على الجزيرة كان حوالي 200 ألف جندي إيطالي و32 ألف ألماني، والألمان اتعززوا لـ70 ألف في آخر يوليو. قصادهم الحلفاء نزلوا بـ160 ألف في الموجة الأولى ووصلوا 467 ألف في القمة. وفي آخر الحملة سحبوا أغلب قواتهم للبر الإيطالي.",
+   "caption": {
+    "before": "على الجزيرة كان ٢٠٠ ألف إيطالي و٣٢ ألف ألماني، والحلفاء ١٦٠ ألف في الموجة الأولى.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "الأرقام ",
+    "keyword": "الحقيقية",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_45.jpg",
+   "credit": "سيراف بعد التسليم — IWM FL 3566 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:HMSM_Seraph_FL3566.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 80,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 911.63,
+   "end_sec": 916.25,
+   "start_frame": 27349,
+   "end_frame": 27488,
+   "badge": "مش لوحدها",
+   "spokenText": "وعشان نبقى دقيقين: الخدعة مش هي اللي كسبت صقلية لوحدها.",
+   "caption": {
+    "before": "الخدعة مش هي اللي كسبت صقلية لوحدها.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "الخدعة ",
+    "keyword": "مش لوحدها",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_20.jpg",
+   "credit": "مؤتمر كازابلانكا — US Navy / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:80-G-38559_(25601980716).jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 81,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 916.25,
+   "end_sec": 931.51,
+   "start_frame": 27488,
+   "end_frame": 27945,
+   "badge": "توقعات غلط",
+   "spokenText": "البريطانيين كانوا متوقعين 10,000 قتيل وجريح في أول أسبوع، واللي حصل كان سُبع الرقم تقريبًا. والبحرية كانت متوقعة تخسر 300 سفينة، وخسرت 12. والحملة اللي متوقع لها 90 يوم خلصت في 38.",
+   "caption": {
+    "before": "البريطانيين كانوا متوقعين ١٠ آلاف ",
+    "keyword": "قتيل",
+    "after": " وجريح في أول أسبوع، واللي حصل سُبع الرقم."
+   },
+   "title": {
+    "before": "١٠ آلاف ",
+    "keyword": "قتيل",
+    "after": " متوقع"
+   },
+   "kind": "archive",
+   "image": "images/MC_22.jpg",
+   "credit": "جنود في صقلية — IWM TR 1247 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:An_Eighth_Army_soldier_enjoys_being_fed_grapes_by_a_local_girl_in_Sicily,_August_1943._TR1247.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 82,
+   "part": "٧ — اللي الألمان عملوه",
+   "start_sec": 931.51,
+   "end_sec": 945.38,
+   "start_frame": 27945,
+   "end_frame": 28361,
+   "badge": "كورسك",
+   "spokenText": "وفيه نتيجة تانية، أبعد: لما هتلر وقف هجوم كورسك يوم 13 يوليو، جزء من السبب إنه كان لسه فاكر إن نزول صقلية مجرد تمهيد، ومحتاج قوات يقدر يحركها بسرعة للبلقان.",
+   "caption": {
+    "before": "لما هتلر ",
+    "keyword": "وقف",
+    "after": " هجوم كورسك، جزء من السبب إنه كان لسه فاكر إن صقلية تمهيد."
+   },
+   "title": {
+    "before": "هتلر ",
+    "keyword": "وقف",
+    "after": " هجوم كورسك"
+   },
+   "kind": "archive",
+   "image": "images/MC_24.jpg",
+   "credit": "كورسك — German Federal Archives / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101III-Zschaeckel-206-35,_Schlacht_um_Kursk,_Panzer_VI_(Tiger_I).jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 83,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 945.38,
+   "end_sec": 953.24,
+   "start_frame": 28361,
+   "end_frame": 28597,
+   "badge": "مين الراجل؟",
+   "spokenText": "فضلت حاجة واحدة مش معروفة: مين الراجل اللي في الكيس؟ لأكتر من 50 سنة، الجواب كان سر.",
+   "caption": {
+    "before": "فضلت حاجة واحدة مش معروفة: مين ",
+    "keyword": "الراجل",
+    "after": " اللي في الكيس؟"
+   },
+   "title": {
+    "before": "مين ",
+    "keyword": "الراجل",
+    "after": " اللي في الكيس؟"
+   },
+   "kind": "archive",
+   "image": "images/MC_11.jpg",
+   "credit": "روني ريد — Wikimedia Commons (CC BY-SA 3.0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Ronnie_Reed_in_1945.jpeg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 84,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 953.24,
+   "end_sec": 963.87,
+   "start_frame": 28597,
+   "end_frame": 28916,
+   "badge": "كتاب مونتاجو ١٩٥٣",
+   "spokenText": "مونتاجو نفسه كتب في كتابه سنة 1953 إن الراجل «مش قد كده»، وإن أنضف حاجة عملها في حياته عملها بعد ما مات.",
+   "caption": {
+    "before": "مونتاجو كتب سنة ١٩٥٣ إن الراجل «",
+    "keyword": "مش قد كده",
+    "after": "»."
+   },
+   "title": {
+    "before": "الراجل ",
+    "keyword": "مش قد كده",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_05.jpg",
+   "credit": "غواصة سيراف — Wikimedia Commons (CC BY-SA 2.0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:HMS_Seraph_(9902944345).jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 85,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 963.87,
+   "end_sec": 973.58,
+   "start_frame": 28916,
+   "end_frame": 29207,
+   "badge": "١٩٩٦",
+   "spokenText": "سنة 1996، مؤرخ هاوٍ اسمه روجر مورجان لقي في الأرشيف العام البريطاني اللي بيقول إن الجثة كانت لويلزي اسمه جليندور مايكل.",
+   "caption": {
+    "before": "سنة ١٩٩٦ مؤرخ ",
+    "keyword": "هاوي",
+    "after": " اسمه روجر مورجان لقى الاسم في الأرشيف."
+   },
+   "title": {
+    "before": "مؤرخ ",
+    "keyword": "هاوي",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_17.jpg",
+   "credit": "مظليون قبل صقلية — Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:US_paratroops_bound_for_Sicily.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 86,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 973.58,
+   "end_sec": 985.6,
+   "start_frame": 29207,
+   "end_frame": 29568,
+   "badge": "١٩٩٨",
+   "spokenText": "ولجنة مقابر الحرب كانت بتتولى القبر، وفي 1998 ضافت على الشاهد في ويلفا سطر: «جليندور مايكل خدم باسم المايجور ويليام مارتن». بس فيه ناس مش مقتنعين.",
+   "caption": {
+    "before": "وفي ١٩٩٨ اتضاف ",
+    "keyword": "على الشاهد",
+    "after": ": جليندور مايكل خدم باسم ويليام مارتن."
+   },
+   "title": {
+    "before": "الاسم ",
+    "keyword": "على الشاهد",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_18.jpg",
+   "credit": "قبر ويليام مارتن في ويلفا — Wikimedia Commons (GFDL)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:William_Martin.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 87,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 985.6,
+   "end_sec": 1000.57,
+   "start_frame": 29568,
+   "end_frame": 30017,
+   "badge": "٢٠٠٤",
+   "spokenText": "سنة 2004، چون ونورين ستيل نشروا كتاب قالوا فيه إن الجثة كانت لبحار من حاملة طائرات بريطانية اسمها داشر، اللي انفجرت في اسكتلندا يوم 27 مارس 1943 ومات فيها 379 من طاقمها.",
+   "caption": {
+    "before": "سنة ٢٠٠٤ چون ونورين ستيل قالوا إن الجثة كانت لبحار من الحاملة ",
+    "keyword": "داشر",
+    "after": "."
+   },
+   "title": {
+    "before": "بحار من ",
+    "keyword": "داشر",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_06.jpg",
+   "credit": "غواصة سيراف في الميناء — Wikimedia Commons (CC BY-SA 2.0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:HMS_Seraph_(9902992724).jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 88,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 1000.57,
+   "end_sec": 1011.79,
+   "start_frame": 30017,
+   "end_frame": 30354,
+   "badge": "",
+   "spokenText": "حجة إن الراجل لازم يبقى ليه لياقة عسكرية وميت في حادث بحري، وإن الجثة كانت أطزج بكتير من جثة قعدت في تلاجة 3 شهور.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "بحار من ",
+    "keyword": "داشر",
+    "after": ""
+   },
+   "kind": "generated",
+   "image": "gen/GN_05.jpg",
+   "image_desc": "حاملة طائرات صغيرة في البحر ودخان طالع من مؤخرتها",
+   "credit": "صورة مولّدة (Nano Banana 3) — مش أرشيفية، بنفس معالجة الحبيبة الأرشيفية"
+  },
+  {
+   "id": 89,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 1011.79,
+   "end_sec": 1020.68,
+   "start_frame": 30354,
+   "end_frame": 30620,
+   "badge": "",
+   "spokenText": "سمّوا البحار چون ميلڤيل. وبعدهم واحد تاني اسمه كولن جريبونز قال إنه توم مارتن، بحار تاني من نفس الحاملة.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "بحار من ",
+    "keyword": "داشر",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_46.jpg",
+   "credit": "سيراف راجعة بورتسموث — IWM / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Seraphmincemeat.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 90,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 1020.68,
+   "end_sec": 1030.5,
+   "start_frame": 30620,
+   "end_frame": 30915,
+   "badge": "البحرية نفسها",
+   "spokenText": "والبحرية البريطانية نفسها قالت في 2004 إن طاقم الحاملة ادّوه معلومات غلط في حفل تأبين، لكن فيه قرائن لسه بتدعم الحكاية.",
+   "caption": {
+    "before": "البحرية قالت إن الطاقم ادّوه معلومات ",
+    "keyword": "غلط",
+    "after": "، وفيه قرائن لسه بتدعم الحكاية."
+   },
+   "title": {
+    "before": "معلومات ",
+    "keyword": "غلط",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_14.jpg",
+   "credit": "ضباط سيراف — IWM A 21112 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_officers_of_HM_Submarine_SERAPH_on_her_return_to_Portsmouth_after_operations_in_the_Mediterranean,_24_December_1943._A21112.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 91,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 1030.5,
+   "end_sec": 1037.52,
+   "start_frame": 30915,
+   "end_frame": 31126,
+   "badge": "لسه محل جدل",
+   "spokenText": "السجلات الرسمية بتقول جليندور مايكل، والمؤرخ دينيس سميث بيرفض حكاية داشر. فده لسه محل جدل.",
+   "caption": {
+    "before": "السجلات ",
+    "keyword": "الرسمية",
+    "after": " بتقول جليندور مايكل، وفيه مؤرخ بيرفض حكاية داشر."
+   },
+   "title": {
+    "before": "السجلات ",
+    "keyword": "الرسمية",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_51.jpg",
+   "credit": "بحّار على دفة سيراف — IWM A 26384 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_Royal_Navy_during_the_Second_World_War_A26384.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 92,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 1037.51,
+   "end_sec": 1045.93,
+   "start_frame": 31125,
+   "end_frame": 31378,
+   "badge": "نقط مفتوحة",
+   "spokenText": "وفيه نقط تانية مفتوحة: مين كتب جوابات پام بالظبط، واسم الصياد اللي لقى الجثة — المصادر بتقول اسمين مختلفين.",
+   "caption": {
+    "before": "نقط مفتوحة: مين كتب جوابات پام، واسم الصياد — المصادر بتقول اسمين.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "مين كتب ",
+    "keyword": "جوابات پام؟",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_25.jpg",
+   "credit": "كاناريس — German Federal Archives / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1979-013-43,_Wilhelm_Canaris.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 93,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 1045.93,
+   "end_sec": 1061.83,
+   "start_frame": 31378,
+   "end_frame": 31855,
+   "badge": "الفرق قد إيه؟",
+   "spokenText": "والسؤال الأكبر: الخدعة دي عملت فرق قد إيه؟ فيه مؤرخين بيقولوا إنها من أنجح عمليات الخداع في الحرب، وفيه اللي بيقول إن خوف هتلر من البلقان كان أهم منها، وإنها جزء من صورة أكبر.",
+   "caption": {
+    "before": "الفرق اللي عملته الخدعة: تقديرات ",
+    "keyword": "مؤرخين",
+    "after": "، مفيش رقم رسمي."
+   },
+   "title": {
+    "before": "تقديرات ",
+    "keyword": "مؤرخين",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_30.jpg",
+   "credit": "الأدميرال كننجهام — IWM / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:INF3-6_Portrait_of_Admiral_Sir_Andrew_Cunningham_(c._1943).jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 94,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 1061.83,
+   "end_sec": 1066.97,
+   "start_frame": 31855,
+   "end_frame": 32009,
+   "badge": "",
+   "spokenText": "الرقم الدقيق محدش يقدر يحسبه — دي تقديرات مؤرخين، مش رقم رسمي.",
+   "caption": {
+    "before": "",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "تقديرات ",
+    "keyword": "مؤرخين",
+    "after": ""
+   },
+   "kind": "archive",
+   "image": "images/MC_33.jpg",
+   "credit": "جرحى صقلية — NARA / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Private_Roy_W._Humphrey_of_Toledo,_Ohio_is_being_given_blood_plasma_after_he_was_wounded_by_shrapnel_in_Sicily_on_8-9-43_-_NARA_-_197268.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 95,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 1066.97,
+   "end_sec": 1081.0,
+   "start_frame": 32009,
+   "end_frame": 32430,
+   "badge": "راجل من الشارع",
+   "spokenText": "بس فيه حاجة واحدة مش محل جدل: راجل عاش في الشارع، ومات لوحده، ومحدش سأله. ودخل التاريخ كضابط إنجليزي مش موجود، وخدم بلده في عملية هي مش عارفها، بعد موته.",
+   "caption": {
+    "before": "راجل عاش في الشارع، ومات لوحده، ودخل التاريخ كضابط مش موجود.",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "خدم ",
+    "keyword": "بلده",
+    "after": " بعد موته"
+   },
+   "kind": "archive",
+   "image": "images/MC_49.jpg",
+   "credit": "لندن ١٩٤٣ — IWM D 16393 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Wartime_Theatre-_Entertainment_in_London,_England,_UK,_August_1943_D16393.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  },
+  {
+   "id": 96,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 1081.0,
+   "end_sec": 1088.48,
+   "start_frame": 32430,
+   "end_frame": 32654,
+   "badge": "قبر باسمين",
+   "spokenText": "في مقبرة في ويلفا، في إسبانيا، فيه قبر مكتوب عليه اسمين. واحد حقيقي، وواحد مش موجود.",
+   "caption": {
+    "before": "في مقبرة في ويلفا قبر مكتوب عليه اسمين: واحد ",
+    "keyword": "حقيقي",
+    "after": "، وواحد مش موجود."
+   },
+   "title": {
+    "before": "واحد ",
+    "keyword": "حقيقي",
+    "after": " وواحد مش موجود"
+   },
+   "kind": "archive",
+   "image": "images/MC_12.jpg",
+   "credit": "طائرات شراعية قبل صقلية — IWM CNA 1002 / Wikimedia Commons (Public domain)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:The_Campaign_in_Sicily_1943_CNA1002.jpg",
+   "enter": "whip",
+   "exit": "zoom"
+  },
+  {
+   "id": 97,
+   "part": "٨ — اللي مش معروف",
+   "start_sec": 1088.49,
+   "end_sec": 1103.92,
+   "start_frame": 32655,
+   "end_frame": 33118,
+   "badge": "سؤالين",
+   "spokenText": "سؤالين ليك في التعليقات. الأول: لو انت مكان مونتاجو، كنت هتاخد جثة راجل مات لوحده من غير إذن أهله؟ والتاني: إيه الفرق بين إنك تخدع عدو وإنك تكتب جواب كدب باسم راجل ميت؟",
+   "caption": {
+    "before": "سؤالين ليك في التعليقات: كنت هتاخد جثة راجل من غير إذن أهله؟",
+    "keyword": "",
+    "after": ""
+   },
+   "title": {
+    "before": "لو انت مكان ",
+    "keyword": "مونتاجو",
+    "after": "؟"
+   },
+   "kind": "archive",
+   "image": "images/MC_23.jpg",
+   "credit": "بومبي بليتشلي بارك — Wikimedia Commons (CC BY-SA 3.0)",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bombe-rebuild.jpg",
+   "enter": "zoom",
+   "exit": "whip"
+  }
+ ],
+ "sfx": [
+  {
+   "frame": 400,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 408,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 658,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 666,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 1015,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 1023,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 1258,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 1266,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 1630,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 1638,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 2216,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 2224,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 2673,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 2681,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 2945,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 2953,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 3388,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 3396,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 3803,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 3811,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 4280,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 4288,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 4444,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 4452,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 4812,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 4820,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 5017,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 5025,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 5330,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 5338,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 5808,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 5816,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 5999,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 6007,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 6381,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 6389,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 6926,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 6934,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 7226,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 7234,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 7649,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 7657,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 7867,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 7875,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 8342,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 8350,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 8483,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 8491,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 8816,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 8824,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 9201,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 9209,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 9791,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 9799,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 10047,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 10055,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 10522,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 10530,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 10945,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 10953,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 11317,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 11638,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 11646,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 12048,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 12056,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 12303,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 12311,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 12700,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 12708,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 13026,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 13034,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 13309,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 13317,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 13649,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 13657,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 13791,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 13799,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 14301,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 14309,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 14641,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 14649,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 14981,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 14989,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 15552,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 15560,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 15759,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 15767,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 16157,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 16165,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 16503,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 16850,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 16858,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 17195,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 17203,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 17697,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 17705,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 18286,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 18294,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 18822,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 18830,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 19318,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 19326,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 19504,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 19736,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 19744,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 20216,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 20224,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 20464,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 20472,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 20975,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 20983,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 21161,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 21169,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 21672,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 21680,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 21858,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 21866,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 22199,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 22207,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 22493,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 22501,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 22726,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 22734,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 22896,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 22904,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 23338,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 23346,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 23732,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 23740,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 24142,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 24150,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 24648,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 24656,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 25026,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 25263,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 25271,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 25531,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 25539,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 25673,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 25681,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 25784,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 25792,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 25989,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 26084,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 26092,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 26510,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 26518,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 26683,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 26691,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 26808,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 26816,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 27349,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 27357,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 27488,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 27496,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 27945,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 27953,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 28361,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 28369,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 28597,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 28605,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 28916,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 28924,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 29207,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 29215,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 29568,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 29576,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 30017,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 30354,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 30362,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 30620,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 30628,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 30915,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 30923,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 31125,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 31133,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 31378,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 31386,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 31855,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 31863,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 32009,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 32017,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 32430,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 32438,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  },
+  {
+   "frame": 32655,
+   "type": "whoosh",
+   "note": "انتقال"
+  },
+  {
+   "frame": 32663,
+   "type": "pop",
+   "note": "ظهور الكارت"
+  }
+ ],
+ "end_card": {
+  "text": "حبر وسر",
+  "question": "لو انت مكان مونتاجو، كنت هتاخد جثة راجل مات لوحده من غير إذن أهله؟",
+  "duration_frames": 45
+ },
+ "sources_card": {
+  "duration_frames": 150,
+  "lines": [
+   "السجلات الرسمية البريطانية (الأرشيف الوطني): أوراق عملية مينسميت، كارنيه ويليام مارتن، وصورة «پام» — WO 106/5921",
+   "إيوان مونتاجو، «الراجل اللي ما كانش موجود» (1953)",
+   "بن ماكينتاير، «عملية مينسميت» (2010)",
+   "دينيس سميث، «Deathly Deception» (2010)",
+   "مايكل هوارد، «الخداع الاستراتيجي في الحرب العالمية التانية»",
+   "برقيات ألترا المفكوكة — بليتشلي پارك (ملفات HW)",
+   "چون لاتيمر، «صقلية: حرب من نوع تاني»",
+   "سجل لجنة مقابر الحرب لقبر ويلفا رقم 1886",
+   "الصور: Imperial War Museums، German Federal Archives، US National Archives، The National Archives، Wikimedia Commons — بالترخيص المذكور في كارت كل صورة"
+  ]
+ }
+}
