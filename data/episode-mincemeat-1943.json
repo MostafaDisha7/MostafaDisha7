@@ -622,9 +622,9 @@
     "after": " بيها"
    },
    "kind": "archive",
-   "image": "images/MC_10.jpg",
-   "credit": "لوحة مشرحة هكني — Wikimedia Commons (CC BY-SA 4.0)",
-   "image_page": "https://commons.wikimedia.org/wiki/File:Mincemeat_-4.jpg",
+   "image": "images/MC_52.jpg",
+   "credit": "حصة تشريح في مستشفى هكني، لندن ١٩٤٣ — IWM D 15527 / Wikimedia Commons",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Male_Nurses-_Life_at_Hackney_Hospital,_London,_1943_D15527.jpg",
    "enter": "whip",
    "exit": "zoom"
   },
@@ -2617,7 +2617,7 @@
    "badge": "سؤالين",
    "spokenText": "سؤالين ليك في التعليقات. الأول: لو انت مكان مونتاجو، كنت هتاخد جثة راجل مات لوحده من غير إذن أهله؟ والتاني: إيه الفرق بين إنك تخدع عدو وإنك تكتب جواب كدب باسم راجل ميت؟",
    "caption": {
-    "before": "سؤالين ليك في التعليقات: كنت هتاخد جثة راجل من غير إذن أهله؟",
+    "before": "سؤالين ليك في التعليقات.",
     "keyword": "",
     "after": ""
    },
@@ -2626,12 +2626,19 @@
     "keyword": "مونتاجو",
     "after": "؟"
    },
-   "kind": "archive",
-   "image": "images/MC_23.jpg",
-   "credit": "بومبي بليتشلي بارك — Wikimedia Commons (CC BY-SA 3.0)",
-   "image_page": "https://commons.wikimedia.org/wiki/File:Bombe-rebuild.jpg",
-   "enter": "zoom",
-   "exit": "whip"
+   "kind": "card",
+   "enter": "fade",
+   "exit": "fade",
+   "card": {
+    "style": "نفس كارت النهاية: خلفية #0B0B0D، مفيش صورة خالص، النص أبيض، والكلمة المفتاحية بالأحمر #D63A2C",
+    "heading_before": "سؤالين ليك في ",
+    "heading_keyword": "التعليقات",
+    "heading_after": "",
+    "questions": [
+     "لو انت مكان مونتاجو، كنت هتاخد جثة راجل مات لوحده من غير إذن أهله؟",
+     "إيه الفرق بين إنك تخدع عدو وإنك تكتب جواب كدب باسم راجل ميت؟"
+    ]
+   }
   }
  ],
  "sfx": [
@@ -3568,7 +3575,6 @@
  ],
  "end_card": {
   "text": "حبر وسر",
-  "question": "لو انت مكان مونتاجو، كنت هتاخد جثة راجل مات لوحده من غير إذن أهله؟",
   "duration_frames": 45
  },
  "sources_card": {
